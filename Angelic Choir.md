@@ -539,18 +539,6 @@ Cerviel
 Male
 Strength
 
-Sansenoi
-Male
-Prebirth
-
-Senoi
-Male
-Birth
-
-Semangelogh
-Male
-Rebirth
-
 Tagas
 Female
 Transmutation
