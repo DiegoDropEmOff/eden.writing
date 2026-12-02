@@ -463,6 +463,18 @@ Jerahmeel
 Male
 Sunday
 
+Sansenoi
+Male
+Prebirth
+
+Senoi
+Male
+Birth
+
+Semangelogh
+Male
+Rebirth
+
 ## Powers, St. Tzadkiel
 
 Tzadkiel
