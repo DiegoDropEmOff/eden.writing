@@ -38,7 +38,7 @@ Metatron - Crown - Keter
 Gallitsur - Wisdom - Chokmah
 Michael - Glory - Hod
 Tzaphqiel - Understanding - Binah
-Tzadkiel - Mercy - Chesed
+Zadkiel - Mercy - Chesed
 Khamael - Valour - Gevurah
 Raphael - Grace - Tiferet
 Haniel - Eternity - Netzach
