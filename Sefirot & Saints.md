@@ -39,7 +39,7 @@ Gallitsur - Wisdom - Chokmah
 Michael - Glory - Hod
 Tzaphqiel - Understanding - Binah
 Zadkiel - Mercy - Chesed
-Khamael - Valour - Gevurah
+Khamael - Judgement - Gevurah
 Raphael - Grace - Tiferet
 Haniel - Eternity - Netzach
 Michael - Glory - Hod
