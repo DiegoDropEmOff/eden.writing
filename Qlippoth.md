@@ -1,1 +1,1 @@
-Qlippoth is the Darkness of the Sefirot.
+Qlippoth is the Darkness of the Sefirot. Satan
