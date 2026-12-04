@@ -36,7 +36,6 @@ Since each Saint is an aspect of God the cornerstone of their light and power is
 
 Metatron - Crown - Keter
 Gallitsur - Wisdom - Chokmah
-Michael - Glory - Hod
 Tzaphqiel - Understanding - Binah
 Zadkiel - Mercy - Chesed
 Khamael - Judgement - Gevurah
