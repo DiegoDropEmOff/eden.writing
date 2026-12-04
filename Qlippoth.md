@@ -4,5 +4,5 @@ Mammon (Greed), enemy
 Asmodeus (Lust), enemy
 Leviathan, (Envy), enemy
 Beelzebub (Gluttony), enemy
-Belphegor (Sloth), enemy
+Belphegor (Sloth), enemy of 
 Sammael (Wrath), enemy of Michael
