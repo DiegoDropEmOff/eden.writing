@@ -477,7 +477,7 @@ Rebirth
 
 ## Powers, St. Zadkiel
 
-Tzadkiel
+Zadkiel
 Female
 Mercy
 Vessel
