@@ -1,7 +1,7 @@
 Qlippoth is the Darkness of the Sefirot. It totals 7 members, each opposing a divinity on the Tree of Life. Satan is their Sovereign who they reign alongside in the Seas of Chaos (Darkness not touched by the Light).
 
-Mammon
-Asmodeus
+Mammon (Greed), enemy
+Asmodeus (Lust),
 Leviathan
 Beelzebub
 Belphegor
