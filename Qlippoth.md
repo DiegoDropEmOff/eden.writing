@@ -4,4 +4,4 @@ Mammon (Greed), enemy
 Asmodeus (Lust),
 Leviathan, (Envy)
 Beelzebub (Gluttony)
-Belphegor
+Belphegor (Sloth)
