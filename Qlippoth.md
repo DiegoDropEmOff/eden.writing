@@ -5,3 +5,4 @@ Asmodeus (Lust), enemy
 Leviathan, (Envy)
 Beelzebub (Gluttony)
 Belphegor (Sloth)
+Sammael (Wrath), enemy of Michael
