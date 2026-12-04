@@ -475,7 +475,7 @@ Semangelogh
 Male
 Rebirth
 
-## Powers, St. Tzadkiel
+## Powers, St. Zadkiel
 
 Tzadkiel
 Female
