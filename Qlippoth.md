@@ -1,1 +1,1 @@
-Qlippoth is the Darkness of the Sefirot. It totals 7 members, each opposing a divinity on the Tree of Life.
+Qlippoth is the Darkness of the Sefirot. It totals 7 members, each opposing a divinity on the Tree of Life. Satan leads 
