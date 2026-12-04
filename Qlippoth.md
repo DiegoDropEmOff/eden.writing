@@ -1,1 +1,1 @@
-Qlippoth is the Darkness of the Sefirot. Satan
+Qlippoth is the Darkness of the Sefirot. It totals 7 members, each 
