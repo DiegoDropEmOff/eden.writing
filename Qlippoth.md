@@ -2,6 +2,6 @@ Qlippoth is the Darkness of the Sefirot. It totals 7 members, each opposing a di
 
 Mammon (Greed), enemy
 Asmodeus (Lust),
-Leviathan, ()
-Beelzebub
+Leviathan, (Envy)
+Beelzebub (Gluttony)
 Belphegor
