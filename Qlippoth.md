@@ -3,7 +3,7 @@ Qlippoth is the Darkness of the Sefirot. It totals 7 members, each opposing a di
 Satan created them from imprinting the respective Sefirot, which then had Darkness inject into the vessels. All are unknowingly subject to his control except Lilith.
 
 Goals of Qlippoth 
-- reclaim Hell, and by proxy 
+- reclaim Hell, and Lilith by proxy 
 
 Mammon (Greed), enemy of Tzaphqiel
 Asmodeus (Lust), enemy of Zadkiel
