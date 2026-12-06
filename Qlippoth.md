@@ -4,6 +4,7 @@ Satan created them by imprinting the respective Sefirot, which then had darkness
 
 Goals of Qlippoth 
 - reclaim Hell, and Lilith by proxy 
+- 
 
 Mammon (Greed), enemy of Tzaphqiel
 Asmodeus (Lust), enemy of Zadkiel
