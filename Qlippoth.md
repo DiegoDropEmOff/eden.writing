@@ -6,7 +6,7 @@ Goals of Qlippoth
 - reclaim Hell, and Lilith by proxy 
 - lead all creations of God towards their destrudo 
 - bring down the Heavens
-- find and consume Adam in order to birth 666 (Cain)
+- find and consume Adam in order to birth 666 (Cain) in union of Lilith
 
 Mammon (Greed), enemy of Tzaphqiel
 Asmodeus (Lust), enemy of Zadkiel
