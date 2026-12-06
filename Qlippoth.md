@@ -18,7 +18,7 @@ Sammael (Wrath), enemy of Raphael
 
 Pytho
 Lucifige Rofcale
-Meririam
+Meriram
 Lilith
 
-It's simply a scheme by Satan as he spends his time completing the Qlippoth variants
+It's simply a scheme by Satan as he spends his time completing the Qlippoth variants for 
