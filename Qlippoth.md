@@ -9,3 +9,5 @@ Sammael (Wrath), enemy of Raphael
 
 Pytho
 Lucifige Rofcale
+Meririam
+Lilith
