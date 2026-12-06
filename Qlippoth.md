@@ -6,3 +6,6 @@ Leviathan, (Envy), enemy of Michael
 Beelzebub (Gluttony)
 Belphegor (Sloth), enemy of Gallitsur
 Sammael (Wrath), enemy of Raphael
+
+Pytho
+Lucifige Rofcale
