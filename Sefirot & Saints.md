@@ -53,6 +53,6 @@ Principality (Angel) of Judgement. He is coined the Master of Demons and Hell fo
 His personality can be said to that of someone who's highly disinterested in anything not part of his interests, and goals. 
 # Trivia
 1. Gallitsur lies a lot - it's no fun to speak what you can figure out. Wisdom must be learned, not fed.
-2. Ruling planets help to contain the power of the Saints. Said planets are more dimensions containing 
+2. Ruling planets help to contain the power of the Saints. Said planets are more dimensions containing parts of the Heavens or in Venus's case, all of Hell.
 
 
