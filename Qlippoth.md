@@ -12,7 +12,7 @@ Goals of Qlippoth
 Mammon (Greed), enemy of Tzaphqiel
 Asmodeus (Lust), enemy of Zadkiel
 Leviathan, (Envy), enemy of Michael
-Beelzebub (Gluttony)
+Beelzebub (Gluttony), enemy of Sandalphon 
 Belphegor (Sloth), enemy of Gallitsur
 Sammael (Wrath), enemy of Raphael
 
