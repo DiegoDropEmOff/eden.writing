@@ -25,4 +25,4 @@ Lilith
 
 It's simply a scheme by Satan as he spends his time completing the Qlippothic variants for Gevurah, Yesod, Netzach. It's for that reason Beelzebub rules. Of course, all of Satan's puppets are unaware of this fact.
 
-All Demons are beautiful 
+All Demons are beautiful—they can't be received openly by others if they don't have the 
