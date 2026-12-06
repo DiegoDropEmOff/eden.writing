@@ -20,3 +20,5 @@ Pytho
 Lucifige Rofcale
 Meririam
 Lilith
+
+It's simply a scheme by Satan as he spends his time completing the Qlippoth variants
