@@ -17,6 +17,8 @@ Belphegor (Sloth), enemy of Gallitsur
 Sammael (Wrath), enemy of Raphael
 
 Pytho
+Astaroth
+Belial
 Lucifige Rofcale
 Meriram
 Lilith
