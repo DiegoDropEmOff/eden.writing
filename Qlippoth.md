@@ -7,7 +7,7 @@ Goals of Qlippoth
 - lead all creations of God towards their destrudo 
 - bring down the Heavens
 - find and consume Adam in order to birth 666 (Cain), in union with Lilith
-- the Beast will be the successor to the God of Darkness
+- the Beast will be the successor to the 
 
 Mammon (Greed), enemy of Tzaphqiel
 Asmodeus (Lust), enemy of Zadkiel
