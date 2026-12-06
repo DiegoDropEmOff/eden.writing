@@ -23,4 +23,4 @@ Lucifige Rofcale
 Meriram
 Lilith
 
-It's simply a scheme by Satan as he spends his time completing the Qlippothic variants for Gevurah, Yesod, Netzach, 
+It's simply a scheme by Satan as he spends his time completing the Qlippothic variants for Gevurah, Yesod, Netzach. It's for that reason 
