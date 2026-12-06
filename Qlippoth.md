@@ -23,4 +23,4 @@ Lucifige Rofcale
 Meriram
 Lilith
 
-It's simply a scheme by Satan as he spends his time completing the Qlippothic variants for Gevurah, Yesod, Netzach. It's for that reason Beelzebub rules. Of
+It's simply a scheme by Satan as he spends his time completing the Qlippothic variants for Gevurah, Yesod, Netzach. It's for that reason Beelzebub rules. Of course, all Satan's puppets are unaware of this face.
