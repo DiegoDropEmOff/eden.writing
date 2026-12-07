@@ -48,7 +48,7 @@ Sandalphon - Kingship - Malkuth
 # Information 
 
 ### Khamael
-Albinism. Bone-coloured skin tone
+Albinism. Bone-coloured skin tone. Physically and ideologically twins with 
 
 Principality (Angel) of Judgement. He is coined the Master of Demons and Hell for his control of the domain and its nine expanding corners. He spends his time either reading on his throne in Pandaemonium or deepening Hell by expanding roots of Light.
 
