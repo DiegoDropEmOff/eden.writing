@@ -50,7 +50,7 @@ Sandalphon - Kingship - Malkuth
 ### Khamael
 Principality (Angel) of Judgement. He is coined the Master of Demons and Hell for his control of the domain and its nine expanding corners. He spends his time either reading on his throne in Pandaemonium or deepening Hell by expanding roots of Light.
 
-His personality can be said to that of someone who's highly disinterested in anything not part of his interests, and goals. Khamael holds an outdated view of Judgement. It's one that morally poses Good versus Evil with no regard for nuance
+His personality can be said to that of someone who's highly disinterested in anything not part of his interests, and goals. Khamael holds an outdated view of Judgement. It's one that takes the moral & religious Good versus Evil as static, solid ideals. Nuance and complexity are meaningless to him, and intent matters more than
 # Trivia
 1. Gallitsur lies a lot - it's no fun to speak what you can figure out. Wisdom must be learned, not fed.
 2. Ruling planets help to contain the power of the Saints. Said planets are more dimensions containing functions of the Heavens or in Venus's case, all of Hell.
