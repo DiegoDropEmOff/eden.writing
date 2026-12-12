@@ -11,7 +11,7 @@ For the past 1000 years Eve had been searching for someone. By the grace of a Hi
 7. [[The Church]]
 # Eden
 
-[[Lore]]
+[[Ideas]]
 [[Concepts]]
 [[Story]]
 [[Arcs]]
