@@ -25,7 +25,7 @@ Vessel
 
 Seraphiel 
 Female
-Potence
+Nigh-omnipotence
 
 Helel
 Male
@@ -38,6 +38,10 @@ Scribing
 Obaddon
 Male
 Doom
+
+Phanurl
+Male
+Presence 
 
 ## Cherubim, St. Gabriel
 
