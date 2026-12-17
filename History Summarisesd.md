@@ -1,1 +1,1 @@
-- Qadmon Ark led by the Ogdoad. It had survivors 
+- Qadmon Ark led by the Ogdoad. It had survivors and what was left of the universe after it entered 
