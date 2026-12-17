@@ -4,10 +4,6 @@ The fundamental structure of the universe is held together by the Tree of Life. 
 
 Unlike the Angels, the Saints can be said to be beyond human attachment - things like morality, friends, love are foreign concepts to them. Their entire identity is to be anchors of God. In modern times some have moved closer towards man rather than seeing themselves as above them. Still, the mentality is present. The relationship between their physiology is best understood as a trinity.
 
-Sefirot wear cloaks when they want to me God. He sits unmoving behind a veil that only shadows the outline of him, throne, inner 2 guards (2 outside).
-
-Phanuel and Helel rotate guard duties.
-
 The names of the Saints listed below, alongside their Prince (if applicable):
 
 1. Metatron
