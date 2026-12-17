@@ -58,4 +58,4 @@ His personality can be said to that of someone who's highly disinterested in any
 2. Ruling planets help to contain the power of the Saints. Said planets are more dimensions containing functions of the Heavens or in Venus's case, all of Hell.
 
 Lucifer
-
+- 
