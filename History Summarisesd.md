@@ -1,1 +1,1 @@
-- Qadmon Ark led by the Ogdoad. It had survivors and what was left of the universe after it entered heat-death. 
+- Qadmon Ark led by the Ogdoad after a coup. It had survivors and what was left of the universe after it entered heat-death. 
