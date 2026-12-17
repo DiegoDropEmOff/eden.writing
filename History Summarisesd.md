@@ -1,1 +1,1 @@
-- Qadmon Ark led by the Ogdoad. It
+- Qadmon Ark led by the Ogdoad. It had survivors 
