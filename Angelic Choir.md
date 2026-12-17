@@ -33,14 +33,14 @@ Adversity
 
 Abdiel 
 Male
-Scribing
+Records
 
 Obaddon
 Doom
 
 Phanuel
 Male
-Attentendance
+Attendance
 
 ## Cherubim, St. Gabriel
 
