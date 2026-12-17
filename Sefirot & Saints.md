@@ -61,6 +61,7 @@ Lucifer
 - Reddish-brown hair
 - Pale blue eyes
 - white shirt with long scarf doubling as a tie
+- wrist gloves
 - tailored black shorts with legs underneath 
 - thigh straps 
 - dress shoes
