@@ -36,7 +36,7 @@ Male
 Scribing
 
 Obaddon
-Male
+
 Doom
 
 Phanuel
