@@ -1,5 +1,5 @@
-- Qadmon Ark led by the Ogdoad after a coup. It had survivors and what was left of the universe after it entered heat-death. The last photons called Inflaton were stored in it.
+- Qadmon Ark, one of 2 ships, was led by the Ogdoad after a coup. It had survivors and what was left of the universe after it entered heat-death. The last photons called Inflaton were stored in it.
 - A passenger called Saclas failed to become a member of the secretive group. 
 - Inflaton became the catalyst for the Primordial Light substance and assorted experiments etc. WINGS. Saclas, as a servant of the Ogdoad, used the first prototype to collect residuals of photo to further energise the Light.
 - Saclas suggested that tethering Inflation to the Darkness like nerves could allow for an easier collection and expunge what's not needed. Since WINGS a conscious manifestation of one's soul they could in theory use the Inflation to create Life through particles, becoming like Gods.
-- 
+- Ogdoad 
