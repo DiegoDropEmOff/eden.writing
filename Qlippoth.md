@@ -19,6 +19,7 @@ Sammael (Wrath), enemy of Raphael
 Pytho
 Astaroth
 Belial
+Baal
 Lucifige Rofcale
 Meriram
 Lilith
