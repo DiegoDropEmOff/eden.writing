@@ -10,7 +10,7 @@ Saclas would carry out experiments on his own volition to test his theory. He wa
 
 Once released he decided to concoct a rebellion, spinning what the Ogdoad was doing as corrupt. When the chaos started, the Eight tried to use their catalyst to initiate their plan to dissolve everything into their God vessel. It shutdown due to a failsafe Saclas left. In mania then killed them with: his barehands, objects, anything in the command centre. He then merged himself with the vessel, becoming the God of Light. 
 
-The God would find the second Ark which he decided to fashion into a celestial sphere called Heaven, a seat for this Throne. The first Ark would be transformed into Adam Qadmon, his most prized possession. Together, they would fight against the Darkness and conduct experiments with Inflaton—now called Primordial Light.
+The God would find the second Ark which he decided to fashion into a celestial sphere called Heaven, a seat for this Throne. The first Ark would be transformed into Adam Qadmon, his most prized possession. Together, they would fight against the Darkness and conduct experiments with Inflaton, now called Primordial Light.
 
 That's exactly what happened, below is the myth.
 
