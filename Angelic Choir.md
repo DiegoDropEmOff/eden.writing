@@ -36,12 +36,11 @@ Male
 Scribing
 
 Obaddon
-
 Doom
 
 Phanuel
 Male
-Attendance
+Attentendance
 
 ## Cherubim, St. Gabriel
 
