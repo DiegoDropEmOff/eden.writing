@@ -25,7 +25,7 @@ Vessel
 
 Seraphiel 
 Female
-Nigh-omnipotence
+Nigh-Omnipotence
 
 Helel
 Male
@@ -41,7 +41,7 @@ Doom
 
 Phanurl
 Male
-Presence 
+Attendance
 
 ## Cherubim, St. Gabriel
 
