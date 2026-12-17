@@ -52,7 +52,7 @@ Vessel
 
 Cherubiel
 Female
-Nigh-omnipresence
+Nigh-Omnipresence
 
 Lailah
 Female
