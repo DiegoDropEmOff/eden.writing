@@ -6,4 +6,4 @@
 - Saclas went ahead with his plan, testing it rigorously with the aid of a member in the Ogdoad. This member was only there to spy on him and collect data. Just before Saclas made his breakthrough his findings were confiscated and he himself was jailed for blasphemy. His punishment was re-education.
 - He was released just before the Ogdoad would go one to enact their plan. Which was so much different than the original. Finding the other Ark resulted in no traces on the condition and whereabouts. Food stores were growing low, animals dying, people agitated. The leadership decided that everyone bar would be dissolved and injected into a divine body administered by them.
 - Having got ahold of what they were doing, Saclas spun the plans as the Ogdoad wanting to covet power for themselves and deliberating killing everyone. A rebellion broke out as a result. The Ogdoad hastily sped up their plans but since it was a hapazardly launched the ships suffered damage, many killed including the Ogdoad.
-- 
+- Saclas then decided to kill the Ogdoad, deciding that he did not wish for them to be part of his 'creation'. Out of pity he retained their souls & destroyed
