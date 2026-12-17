@@ -59,4 +59,6 @@ His personality can be said to that of someone who's highly disinterested in any
 
 Lucifer
 - Reddish-brown hair
-- 
+- Pale blue eyes
+- white shirt with long scarf doubling as a tie
+- tailored black shorts
