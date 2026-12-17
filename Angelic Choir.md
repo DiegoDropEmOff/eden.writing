@@ -39,7 +39,7 @@ Obaddon
 Male
 Doom
 
-Phanurl
+Phanuel
 Male
 Attendance
 
