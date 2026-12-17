@@ -26,4 +26,4 @@ Lilith
 
 It's simply a scheme by Satan as he spends his time forging the Qlippothic variants for Gevurah, Yesod, Netzach and doubling as advisor for the false King. It's for that reason Beelzebub rules. Of course, all of Satan's puppets are unaware of this fact. 
 
-All Demons are beautiful—they can't be received openly by others if they don't have the looks. Their Darkness feeds on the desires and evil of mankind and the world.
+All Demons are beautiful—they can't be received openly by others if they don't have the looks. Their Darkness feeds on the desires and evil of mankind and the world. Demons wear masks that are emblematic of what is used to worship them in the human world (ie. cow mask for a golden cow).
