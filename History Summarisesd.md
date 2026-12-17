@@ -1,2 +1,3 @@
 - Qadmon Ark led by the Ogdoad after a coup. It had survivors and what was left of the universe after it entered heat-death. The last photons called Inflaton were stored in it.
 - A passenger called Saclas failed to become a member of the secretive group. 
+- Inflaton became the catalyst for the Primordial Light substance and assorted experiments etc. WINGS
