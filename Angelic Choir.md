@@ -123,7 +123,7 @@ Vessel
 
 Ophaniel
 Male
-Science
+Nigh-Omniscience
 
 Uriel
 Male
