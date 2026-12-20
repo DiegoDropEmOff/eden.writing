@@ -1,4 +1,4 @@
-- Adam fell to Earth like a comet over the North.
+- Adam fell to Earth like a comet over the East of the world.
 
 - Eve is captured by Mammon. Beelzebub recognises that she could be a useful bargaining chip to make Adam enter New Hell (to rescue her). He gives her a friendly & historical tour (spurred by Satan) of the environment after the fall of Khamael. He also speaks of the past of Darkness and shows her Lilith, Womb of all Abominations. Beelzebub plays the role of someone who means no harm, lets Eve know that she is a guest, the idea that this is an unfortunate situation that he can help her adapt to as long as she listens. He makes sure to give his protection for anything she may do that offends the Demons.
 
