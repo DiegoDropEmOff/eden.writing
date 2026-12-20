@@ -61,6 +61,7 @@ His personality can be said to that of someone who's highly disinterested in any
 
 ### Raphael
 Rachael wears bandages together that form & wrap around to look like Bedouin desert ware. He has a staff. He wears light clothing as he's super hot.
+
 # Trivia
 1. Gallitsur lies a lot - it's no fun to speak what you can figure out. Wisdom must be learned, not fed.
 2. Ruling planets help to contain the power of the Saints. Said planets are more dimensions containing functions of the Heavens or in Venus's case, all of Hell.
