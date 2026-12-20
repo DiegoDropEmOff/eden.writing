@@ -45,6 +45,8 @@ Michael - Glory - Hod
 Gabriel - Foundation - Yesod
 Sandalphon - Kingship - Malkuth
 
+Sefirot wear cloaks when they want to me God. He sits unmoving behind a veil that only shadows the outline of him, throne, inner 2 guards (2 outside). Phanuel and Helel rotate guard duties.
+
 # Information 
 
 ### Khamael
