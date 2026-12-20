@@ -47,7 +47,10 @@ Sandalphon - Kingship - Malkuth
 
 Sefirot wear cloaks when they want to meet with God or hold formal group arrangements. He sits unmoving behind a veil that only shadows the outline of him, throne, inner 2 guards (2 outside). The outer guards Abdiel and Lucifer convey God's will when needed.
 
-# Information 
+# Information
+
+### Metatron 
+Metatron is an angel personally made by God in his image. Sandalphon was made soon after, a non-identifiable being as holder of the Earth.
 
 ### Khamael
 Albinism. Bone-coloured skin tone. Physically and ideologically twins with Tzaphqiel. Wears dark khaki military uniform with a clergic collar.
