@@ -34,7 +34,7 @@ Seating Princes
 
 Since each Saint is an aspect of God the cornerstone of their light and power is based upon that exact thing.
 
-Keter is God's ultimate control over everything in reality, and the point where Primordial Light is diluted into the world. Chokmah is the database where all verifiable information in the world is stored, the repository. Binah is the connection between everything in the world and Light. Chesed is the right scale of judgment which allows one to be reborn and enter. Gevurah is the left scale of judgement which sends one into damnation with potential for salvation.
+Keter is God's ultimate control over everything in reality, and the point where Primordial Light is diluted into the world. Chokmah is the database where all verifiable information in the world is stored, the repository. Binah is the connection between everything in the world and Light. Chesed is the right scale of judgment which allows souls to be reborn and enter Paradise. Gevurah is the left scale of judgement which sends one into damnation with potential for salvation.
 
 Metatron - Crown - Keter
 Gallitsur - Wisdom - Chokmah
