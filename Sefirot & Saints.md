@@ -57,7 +57,7 @@ Albinism. Bone-coloured skin tone. Physically and ideologically twins with Tzaph
 
 Principality (Angel) of Judgement. He is titled the Conqueror of Demons and Master of Hell, for his control of the domain and its nine expanding corners. He spends his time either reading on his throne in Pandemonium or expanding roots of Light.
 
-He's completely apathy towards everything that doesn't concerned the Heavens' authority over Hell. Khamael holds an outdated view of Judgement. It's one that takes the moral & religious Good versus Evil as static, solid ideals. Nuance and complexity are meaningless to him, and intent is nothing to outcome.
+He's completely apathy towards everything that doesn't concerned the Heavens' authority over Hell. He has 
 
 ### Raphael
 Rachael wears bandages together that form & wrap around to look like Bedouin desert ware. He has a staff. He wears light clothing as he's roasting.
