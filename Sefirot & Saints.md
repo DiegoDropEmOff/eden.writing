@@ -53,7 +53,7 @@ Sefirot wear cloaks when they want to meet with God or hold formal group arrange
 Metatron is an angel personally made by God in his image. Sandalphon was made soon after, a non-identifiable being as holder of the Earth.
 
 ### Khamael
-Albinism. Bone-coloured skin tone. Physically and ideologically twins with Tzaphqiel. Wears dark khaki military uniform with a clergic collar.
+Albinism. Bone-coloured skin tone. Physically and ideologically twins with Tzaphqiel. Wears dark khaki military uniform with a clergical collar.
 
 Principality (Angel) of Judgement. He is coined the Master of Demons and Hell for his control of the domain and its nine expanding corners. He spends his time either reading on his throne in Pandemonium or deepening Hell by expanding roots of Light.
 
