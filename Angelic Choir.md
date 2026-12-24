@@ -8,7 +8,7 @@ The second-in-command of a Saint's heavenly host. The duties relegated to them v
 
 # Angels 
 
-The Angels are light beings serving under the Saints. 'Angels' is a general term for all Hosts. As can be guessed each Choir is a distinct species of Angel, and each species serves a purpose in the Heavenly Order. Each Angel is gifted an area of responsibility, in other words a domain, to maintain in God's Heavenly order. Their concern is the regulation of it and preventation of Darkness
+The Angels are light beings serving under the Saints. 'Angels' is a general term for all Hosts. As can be guessed each Choir is a distinct species of Angel, and each species serves a purpose in the Heavenly Order. Each Angel is gifted an area of responsibility, in other words a domain, to maintain in God's Heavenly order. Their concern is the regulation of it and preventation of Darkness infec
 
 ## Lesser YHVH
 ###### Proxy of God
