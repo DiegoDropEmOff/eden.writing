@@ -10,7 +10,7 @@ The second-in-command of a Saint's heavenly host. The duties relegated to them v
 
 The Angels are light beings serving under the Saints. 'Angels' is a general term for all Hosts. As can be guessed each Choir is a distinct species of Angel, and each species serves a purpose in the Heavenly Order. Each Angel is gifted an area of responsibility, in other words a domain, to maintain in God's Heavenly order. Their concern is the regulation of the domain and preventation of Darkness infecting them and disruptions in the course of the domain.
 
-Any Angel can be called up to enact divine punishment. Usually the Archangels do it with the cooperation of whichever Angels on Earth, while in Hell the Principalities do it.
+Any Angel can be called up to enact divine punishment. Usually the Archangels do it with the cooperation of whichever Angels on Earth, while in Hell the Principalities do it under the guidance of Khamael.
 
 ## Lesser YHVH
 ###### Proxy of God
