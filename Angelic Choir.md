@@ -703,7 +703,7 @@ Arphugitonos
 Female
 Darkness
 ## Angels, St. Sandalphon
-###### 
+###### Protect humans on Earth from Demons
 
 Sandalphon
 Male
