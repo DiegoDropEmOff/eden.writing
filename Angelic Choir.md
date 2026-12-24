@@ -699,7 +699,7 @@ Corrosion
 
 Arphugitonos  
 Female
-Shadow
+Darkness
 ## Angels, St. Sandalphon
 
 Sandalphon
