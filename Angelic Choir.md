@@ -45,7 +45,7 @@ Male
 Attendance
 
 ## Cherubim, St. Gabriel
-###### Handle the cyclic functions of the world such as birth, rebirth
+###### Handle the cyclic functions of the world
 
 Gabriel
 Male
