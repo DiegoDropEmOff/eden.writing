@@ -492,7 +492,7 @@ Male
 Rebirth
 
 ## Powers, St. Zadkiel
-###### 
+###### Hold post in each 9 corner
 
 Zadkiel
 Female
