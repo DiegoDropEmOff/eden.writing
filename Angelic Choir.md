@@ -523,11 +523,11 @@ Gravity
 Male
 War
 
-Ezequeel
+~~Ezequeel
 Female
 Atoms
 
-Araqiel 
+~~Araqiel 
 Male
 Form
 
