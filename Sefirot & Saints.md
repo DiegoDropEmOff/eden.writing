@@ -60,7 +60,7 @@ Principality (Angel) of Judgement. He is coined the Master of Demons and Hell fo
 His personality can be said to that of someone who's highly disinterested in anything not part of his interests, and goals. Khamael holds an outdated view of Judgement. It's one that takes the moral & religious Good versus Evil as static, solid ideals. Nuance and complexity are meaningless to him, and intent is nothing to outcome.
 
 ### Raphael
-Rachael wears bandages together that form & wrap around to look like Bedouin desert ware. He has a staff. He wears light clothing as he's super hot.
+Rachael wears bandages together that form & wrap around to look like Bedouin desert ware. He has a staff. He wears light clothing as he's roasting.
 
 # Trivia
 1. Gallitsur lies a lot - it's no fun to speak what you can figure out. Wisdom must be learned, not fed.
