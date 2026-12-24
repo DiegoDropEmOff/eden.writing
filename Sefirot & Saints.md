@@ -59,7 +59,7 @@ Principality (Angel) of Judgement. He is titled the Conqueror of Demons and Mast
 
 He's completely apathy towards everything that doesn't concerned the Heavens' authority over Hell. He has an extreme strictness in regards to God's laws. Everything is done to the fundamental meaning of the word. Judgement in Gevurah is one without compassion. It expects the complete purity & innocence of the individual under it. There is no in-between. That is how people are punished after Death, when deciding to send to them to Paradise or damnation.
 
-
+With
 
 ### Raphael
 Rachael wears bandages together that form & wrap around to look like Bedouin desert ware. He has a staff. He wears light clothing as he's roasting.
