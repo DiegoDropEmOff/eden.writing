@@ -17,7 +17,7 @@ Male
 Crown
 Vessel
 ## Seraphim, St. Michael 
-### Guard the
+### Guard the Throne and lead the armies
 Michael
 Male
 Glory
