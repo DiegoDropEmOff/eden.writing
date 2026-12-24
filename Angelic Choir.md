@@ -676,7 +676,7 @@ Male
 Ferrying 
 
 ## Archangels, St. Tzaphqiel
-###### Enact the gravest of divine punishment on nations
+###### Enact the gravest divine punishments on nations & individuals
 
 Tzaphqiel
 Female
