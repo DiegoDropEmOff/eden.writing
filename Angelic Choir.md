@@ -568,9 +568,46 @@ Kyriel
 Male
 Gates
 
-Nina 
+~~Samyaza 
+Male
+Stars
+
+~~Azazel
+Male 
+Instincts
+
+~~Baraqijal
 Female
-Law
+Planets
+
+~~Armaros
+Male
+Spells
+
+~~Kokabel 
+Female
+Sigils
+
+~~Sariel
+Female
+Gravity
+
+~~Gadreel
+Male
+War
+
+~~Ezequeel
+Female
+Atoms
+
+~~Araqiel 
+Male
+Form
+
+~~Penemue
+Female
+Purpose
+
 
 ## Principalities, St. Khamael
 
