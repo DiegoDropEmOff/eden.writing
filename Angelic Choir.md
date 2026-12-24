@@ -926,10 +926,6 @@ Charms
 Female
 Desire
 
-Azrael
-Male
-Death
-
 Mansematt
 Male
 Evils
