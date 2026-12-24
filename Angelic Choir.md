@@ -612,7 +612,7 @@ Female
 Purpose
 
 ## Principalities, St. Khamael
-###### Carry ot
+###### Guard the nine corners of 
 
 Khamael
 Male
