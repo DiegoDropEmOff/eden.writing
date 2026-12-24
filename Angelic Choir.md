@@ -203,6 +203,10 @@ Abachta
 Female
 Fundamentals
 
+Nina 
+Female
+Law
+
 ## Virtues, St. Raphael
 ###### Representing the natural forces of the world
 
