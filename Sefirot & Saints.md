@@ -52,7 +52,7 @@ Sefirot wear cloaks when they want to meet with God or hold formal group arrange
 # Information
 
 ### Metatron 
-Metatron is an angel personally made by God in his image. Sandalphon was made soon after, a non-identifiable being as holder of the Earth.
+Metatron is an angel personally made by God in his image. Sandalphon was made soon after, a non-identifiable being as holder of the Earth. As God was 'the battery' for Primordial Light
 
 ### Khamael
 Albinism. Bone-coloured skin tone. Physically and ideologically twins with Tzaphqiel. Wears dark khaki military uniform with a clergical collar.
