@@ -172,7 +172,7 @@ Male
 Reconstruction
 
 ## Dominions, St. Haniel
-###### Messengers between the nations 
+###### Messengers between the nations on Earth and Heavens
 
 Haniel
 Female
