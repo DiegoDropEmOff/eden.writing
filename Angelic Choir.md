@@ -506,7 +506,6 @@ Sickness
 Zethar
 Male
 Mortality
-Adler
 
 Amamiel
 Female
