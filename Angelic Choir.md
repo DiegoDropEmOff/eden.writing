@@ -37,12 +37,12 @@ Abdiel
 Male
 Records
 
-~~Obaddon
-Doom
-
 Phanuel
 Male
 Attendance
+
+~~Obaddon
+Doom
 
 ## Cherubim, St. Gabriel
 ###### Handle the cyclic functions of the world
