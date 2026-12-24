@@ -62,6 +62,15 @@ His personality can be said to that of someone who's highly disinterested in any
 ### Raphael
 Rachael wears bandages together that form & wrap around to look like Bedouin desert ware. He has a staff. He wears light clothing as he's roasting.
 
+## Michael
+Glory is gained from battle even without victory. Only those with a sense of Glory can win battle and understand the will to fight. 
+
+When fighting the battle many things flow through one. To protect, honourable sacrifice, service for others, fear. Michael recognises it all, for these things flow through his veins. Such have hardened his look into stone.
+
+That is why, when he is injected with the data of Adam's battles he feels confusion. Adam does not fight for anything. He does not feel a thing. Yet he's achieved victory every instance. It's said that prayers to Haniel can ensure it for those with faltered hearts, yet he still feels nothing.
+
+So he intends to beat out what the cause is for no Glory when he faces battle and in victory.
+
 # Trivia
 1. Gallitsur lies a lot - it's no fun to speak what you can figure out. Wisdom must be learned, not fed.
 2. Ruling planets help to contain the power of the Saints. Said planets are more dimensions containing functions of the Heavens or in Venus's case, all of Hell.
