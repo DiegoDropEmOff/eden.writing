@@ -55,7 +55,7 @@ Metatron is an angel personally made by God in his image. Sandalphon was made so
 ### Khamael
 Albinism. Bone-coloured skin tone. Physically and ideologically twins with Tzaphqiel. Wears dark khaki military uniform with a clergical collar.
 
-Principality (Angel) of Judgement. He is titled the Conqueror of Demons and Master of Hell, for his control of the domain and its nine expanding corners. He spends his time either reading on his throne in Pandemonium or deepening Hell by expanding roots of Light.
+Principality (Angel) of Judgement. He is titled the Conqueror of Demons and Master of Hell, for his control of the domain and its nine expanding corners. He spends his time either reading on his throne in Pandemonium or expanding roots of Light.
 
 His personality can be said to that of someone who's highly disinterested in anything not part of his interests, and goals. Khamael holds an outdated view of Judgement. It's one that takes the moral & religious Good versus Evil as static, solid ideals. Nuance and complexity are meaningless to him, and intent is nothing to outcome.
 
