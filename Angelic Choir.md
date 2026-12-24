@@ -60,6 +60,10 @@ Lailah
 Female
 Guf
 
+Azrael
+Male
+Death
+
 Hlm
 Male
 Firmament
