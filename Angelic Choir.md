@@ -499,23 +499,23 @@ Vessel
 Male
 Stars
 
-Azazel
+~~Azazel
 Male 
 Instincts
 
-Baraqijal
+~~Baraqijal
 Female
 Planets
 
-Armaros
+~~Armaros
 Male
 Spells
 
-Kokabel 
+~~Kokabel 
 Female
 Sigils
 
-Sariel
+~~Sariel
 Female
 Gravity
 
