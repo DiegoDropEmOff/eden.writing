@@ -612,7 +612,7 @@ Female
 Purpose
 
 ## Principalities, St. Khamael
-###### 
+###### Carry ot
 
 Khamael
 Male
