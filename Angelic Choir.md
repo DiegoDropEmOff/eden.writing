@@ -492,7 +492,7 @@ Male
 Rebirth
 
 ## Powers, St. Zadkiel
-###### Hold post in each corner of Hell
+###### Exterminate Demons in the growing corners of Hell
 
 Zadkiel
 Female
