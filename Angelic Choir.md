@@ -123,7 +123,7 @@ Male
 Veils
 
 ## Ophanim, St. Gallitsur
-###### Protecting and 
+###### Protecting and upholding the Heavens
 
 Gallitsur
 Male
