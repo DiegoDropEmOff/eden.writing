@@ -612,7 +612,7 @@ Female
 Purpose
 
 ## Principalities, St. Khamael
-###### Guard the nine corners of 
+###### Guard the nine corners of Hell
 
 Khamael
 Male
@@ -676,6 +676,7 @@ Male
 Ferrying 
 
 ## Archangels, St. Tzaphqiel
+###### 
 
 Tzaphqiel
 Female
