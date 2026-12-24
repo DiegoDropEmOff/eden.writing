@@ -37,7 +37,7 @@ Abdiel
 Male
 Records
 
-Obaddon
+~~Obaddon
 Doom
 
 Phanuel
@@ -519,7 +519,7 @@ Sigils
 Female
 Gravity
 
-Gadreel
+~~Gadreel
 Male
 War
 
