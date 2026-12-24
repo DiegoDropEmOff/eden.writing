@@ -18,7 +18,7 @@ Male
 Crown
 Vessel
 ## Seraphim, St. Michael 
-###### Guard the Throne of God and the rest of the Heavens
+###### Guard the Throne and lead the drone armies
 
 Michael
 Male
