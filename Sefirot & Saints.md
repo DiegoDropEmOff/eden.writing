@@ -57,7 +57,7 @@ Albinism. Bone-coloured skin tone. Physically and ideologically twins with Tzaph
 
 Principality (Angel) of Judgement. He is titled the Conqueror of Demons and Master of Hell, for his control of the realm and its nine expanding corners. He spends his time either reading on his throne in Pandemonium or expanding roots of Light.
 
-He's completely apathy towards everything that doesn't concerned the Heavens' authority over Hell. He has an extreme strictness in regards to God's laws. Everything is done to the fundamental meaning of the word. Judgement in Gevurah is one without compassion. It expects complete purity of the individual unde
+He's completely apathy towards everything that doesn't concerned the Heavens' authority over Hell. He has an extreme strictness in regards to God's laws. Everything is done to the fundamental meaning of the word. Judgement in Gevurah is one without compassion. It expects complete purity of the individual under it, 
 
 ### Raphael
 Rachael wears bandages together that form & wrap around to look like Bedouin desert ware. He has a staff. He wears light clothing as he's roasting.
