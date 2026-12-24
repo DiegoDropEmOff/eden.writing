@@ -204,6 +204,7 @@ Female
 Fundamentals
 
 ## Virtues, St. Raphael
+###### Representing the natural forces of the world
 
 Raphael
 Male
