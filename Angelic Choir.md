@@ -704,7 +704,7 @@ Corrosion
 
 Arphugitonos  
 Female
-Darkness
+Twilight
 ## Angels, St. Sandalphon
 ###### Protect humans on Earth from Demons and help the Church
 
