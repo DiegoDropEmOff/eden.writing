@@ -14,13 +14,13 @@ Asmodeus (Lust), enemy of Zadkiel
 Leviathan, (Envy), enemy of Michael
 Beelzebub (Gluttony), enemy of Sandalphon 
 Belphegor (Sloth), enemy of Gallitsur
-Sammael (Wrath), enemy of Raphael
+Lucifige Rofcale (Wrath), enemy of Raphael
 
 Pytho
 Astaroth
 Belial
 Baal
-Lucifige Rofcale
+Sammael
 Meriram
 Lilith
 
