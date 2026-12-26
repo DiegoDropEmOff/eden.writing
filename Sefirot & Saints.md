@@ -47,7 +47,7 @@ Michael - Glory - Hod
 Gabriel - Foundation - Yesod
 Sandalphon - Kingship - Malkuth
 
-Sefirot wear cloaks when they want to meet with God or hold formal group arrangements. He sits unmoving behind a veil that only shadows the outline of him, throne, inner 2 guards (2 outside). The outer guards Abdiel and Lucifer convey God's will when needed.
+Sefirot wear cloaks when they want to meet with God or hold formal group arrangements. He sits unmoving behind a veil that only shadows the outline of him and the throne. He has 4 guards outside the palanquin. God's voice is very obscured.
 
 # Information
 
