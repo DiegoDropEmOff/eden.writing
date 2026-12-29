@@ -16,6 +16,6 @@ The vessels of the Tree called Sefirot were special. Unlike souls they possessed
 
 In the end, God would find a way to draw on Infinite Light to fuel his systems. Unfortunately it would take a toll, which confined him to the Heavens (in the Second Epoch).
 
-Neshamah - Ruach ascends to this after death
-Ruach - a soul of light within humans that enables t
+Neshamah - Ruach ascends to this after death to enter Guf
+Ruach - a soul of light within humans that lets them have their body of Darkness
 Chayah - a soul in object, plants, animals etc.
