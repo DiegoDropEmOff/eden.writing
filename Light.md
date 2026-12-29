@@ -1,4 +1,4 @@
-Pure Light | Primordial Light | Inflaton
+
 
 Inflaton w
 
