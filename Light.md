@@ -8,7 +8,7 @@ The key to keeping the Kugelblitz Reactor was the consumption of souls. It was r
 
 With the resource being finite despite the mass scale it could be utilised at, God went on to experiment creating unlimited sources. The Primeval Man was the perfect union between the forces of Light and Dark as they infinitely destroyed and recreated the other in balance. However he was sacrificed in the war against Darkness.
 
-
+When God went on to stabilise the world he attempted to create two 'seats' in his Tree of Life to 
 
 Notes
 - before existence - Infinite Light filled the space
