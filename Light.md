@@ -23,4 +23,5 @@ Neshamah - Ruach ascends to this after death to enter Guf
 Ruach - a soul of light within humans that lets them have their body of Darkness
 Chayah - a soul in object, plants, animals etc.
 Yechidah - the unified soul substance of all things dead within Guf
-Sefirot - emanations of God set to rule of the highest aspects
+Sefirot - emanations of God set to lead cohort of Angels, ruler parts of his order, and be functions of the universe
+Angels - beings under the Sefirot that
