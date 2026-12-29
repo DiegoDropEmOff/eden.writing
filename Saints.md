@@ -57,7 +57,7 @@ Metatron is an angel personally made by God in his image. Sandalphon was made so
 Metatron and Sandalphon switch positions every few weeks. They fight differently. Since God and Sandalphon wear masks it's easy to fool everyone.
 
 ### Khamael
-Albinism. Bone-coloured skin tone. Physically and ideologically twins with Tzaphqiel. Wears dark khaki military uniform with a clergical collar.
+Albinism. Bone-coloured skin tone. Physically and ideologically twins with Tzaphqiel. Wears dark khaki military uniform with a clerical collar.
 
 Principality (Angel) of Judgement. He is titled the Conqueror of Demons and Master of Hell, for his control of the realm and its nine expanding corners. He spends his time either reading on his throne in Pandemonium or expanding roots of Light.
 
