@@ -25,4 +25,4 @@ Chayah - a soul in object, plants, animals etc.
 Yechidah - the unified soul substance of all things dead within Guf
 Sefirot - emanations of God set to lead cohort of Angels, ruler parts of his order, and be staples of the universe
 Angels - beings under the Sefirot that reside over domains (functions) of the world
-Wise Men - a group surrounding God's throne, to help advise and decide on 
+Wise Men - a group surrounding God's throne, to help advise and decide on orders concerning h
