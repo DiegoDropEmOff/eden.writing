@@ -10,7 +10,7 @@ With the resource being finite despite the mass scale it could be utilised at, G
 
 When God went on to stabilise the world he attempted to create two 'seats' in his Tree of Life to continue the flow of Primordial Light by drawing out Infinite Light. The first true light being (Metatron) made in God's image failed. Through tzimtzum, pouring Primordial Light into Darkness to dilute, was the second being. The modern universe was marked by his birth. Although his pieces had to be scavenged and put back together.
 
-The birth of the universe was a mistake. Like the previous one it'd be on a timer before takeover by Darkness. That's why God went on to create an order of 8 more pure (Primordial Light) beings in the Tree of Light. Everything would be connected to them as they would help keep it together through a less concentrated Light being emitted form them through shefa (flow)
+The birth of the universe was a mistake. Like the previous one it'd be on a timer before takeover by Darkness. That's why God went on to create an order of 8 more pure (Primordial Light) beings in the Tree of Light. Everything would be connected to them as they would help keep it together through a less concentrated Light being hasha
 
 Finally
 
