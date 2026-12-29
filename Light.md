@@ -1,6 +1,6 @@
 The form without form. Within the Qadmon Ark Kugelblitz Reactors were created to produce it. This machine was limited, requiring regular missions outside the Ark to obtain Primordial Light to keep the creation process going. Through the Breit-Wheeler and Bose-Einstein processes of their ancestors Primordial Light was converted into matter and a liquid. It is similar to soma as someone starts to feel never happiness, peace, and ignorance.
 
-This was consumed to sustain the population as normal food and beverage ran out. Since, body is a physically projected image of the soul individuals ended up dissolving and being absorbed by the Kugelblitz. The key to keeping the Kugelblitz Reactor was the consumption of souls. It was renamed the Guf Treasury for the purpose of storing souls - through ejection or 
+This was consumed to sustain the population as normal food and beverage ran out. Since, body is a physically projected image of the soul individuals ended up dissolving and being taken in by the Kugelblitz. The key to keeping the Kugelblitz Reactor was the consumption of souls. It was renamed the Guf Treasury for the purpose of storing souls - through ejection or absorbing.
 
 Notes
 - before existence - Infinite Light filled the space
