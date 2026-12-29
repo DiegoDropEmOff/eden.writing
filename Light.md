@@ -6,7 +6,7 @@ Primordial Light was consumed to sustain the population as normal food and bever
 
 The key to keeping the Kugelblitz Reactor was the consumption of souls. It was renamed the Guf Treasury for the purpose of storing souls - through ejection or absorbing. The Ogdoad, masters of the Ark, planned to make the entire dead universe a Paradise. Saclas won over them with his wish to recreate the world from scratch using Primordial Light.
 
-With the resource being finite despite the mass scale it could be utilised at, God went on to experiment creating unlimited sources. The Primeval Man was the perfect union between the forces of Light and Dark as they infinitely destroyed and recreated the other in balance. However he was sacrificed in the war against Darkness.
+With the resource being finite despite the mass scale it could be utilised at, God went on to experiment creating unlimited sources. The Primeval Man was the perfect union between the forces of Light and Dark as they infinitely destroyed and recreated the other in balance. He also discovered the origin of Light - However he was sacrificed in the war against Darkness.
 
 When God went on to stabilise the world he attempted to create two 'seats' in his Tree of Life to continue the flow of Primordial Light.
 
