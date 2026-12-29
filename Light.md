@@ -1,4 +1,4 @@
-The form without form. 
+The form without form. Within the Qadmon Ark Kugelblitz Reactors were created to produce it
 
 Notes
 - before existence - Infinite Light filled the space
