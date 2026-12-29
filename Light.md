@@ -1,6 +1,6 @@
 Pure Light | Primordial Light | Inflaton
 
-
+Inflaton 
 
 Notes
 - before existence - Infinite Light filled the space
