@@ -2,9 +2,9 @@ The form without form. Within the Qadmon Ark a Kugelblitz Reactor was created to
 
 Through the Breit-Wheeler and Bose-Einstein processes of their ancestors Primordial Light was converted into matter and a liquid. It is similar to soma as someone starts to feel never happiness, peace, and ignorance.
 
-Primordial Light was consumed to sustain the population as normal food and beverage ran out. Since the body is a physically projected image of the soul, individuals ended up dissolving and being taken in by the Kugelblitz as it was the closest conglomeration of souls.
+Primordial Light was consumed to sustain the population as normal food and beverage ran out. Since the body is a physically projected image of the soul, individuals ended up dissolving and being taken in by the Kugelblitz Reactor as it was the closest conglomeration of souls.
 
-The key to keeping the Kugelblitz Reactor was the consumption of souls. It was renamed the Guf Treasury for the purpose of storing souls - through ejection or absorbing. The Ogdoad, masters of the Ark, planned to make the entire dead universe a Paradise. Saclas won over them with his wish to recreate the world from scratch using Primordial Light.
+The key to keeping the Kugelblitz was the consumption of souls. It was renamed the Guf Treasury for the purpose of storing souls - through ejection or absorbing. The Ogdoad, masters of the Ark, planned to make the entire dead universe a Paradise. Saclas won over them with his wish to recreate the world from scratch using Primordial Light.
 
 With the resource being finite despite the mass scale it could be utilised at, God went on to experiment creating unlimited sources. The Primeval Man was the perfect union between the forces of Light and Dark as they infinitely destroyed and recreated the other in balance. He also discovered the origin of Light - the Ohr Ein Sof (Infinite Light) which the man could draw out to source his Primordial Light. However he was sacrificed in the war against Darkness which was a lost.
 
