@@ -17,7 +17,8 @@ The vessels of the Tree called Sefirot were special. Unlike souls they possessed
 In the end, God would find a way to draw on Infinite Light to fuel his systems. Unfortunately it would take a toll, which confined him to the Heavens (in the Second Epoch). In his stead the Wise Men (automations powered by Infinite Light) would give judgement in his capacity to properly do so.
 
 Ohr Ein Sof - Infinite Light which existed before the world even did and originating from beyond
-Ohr - a reduced Primordial Light
+Ohr - Primordial Light which is a reduced Infinite Light that exists to sustain the world and feed down into Ma'or
+Ma'or - a less concentrated Primordial Light for everything within to live on
 Neshamah - Ruach ascends to this after death to enter Guf
 Ruach - a soul of light within humans that lets them have their body of Darkness
 Chayah - a soul in object, plants, animals etc.
