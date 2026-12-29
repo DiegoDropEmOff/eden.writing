@@ -8,7 +8,7 @@ The key to keeping the Kugelblitz Reactor was the consumption of souls. It was r
 
 With the resource being finite despite the mass scale it could be utilised at, God went on to experiment creating unlimited sources. The Primeval Man was the perfect union between the forces of Light and Dark as they infinitely destroyed and recreated the other in balance. He also discovered the origin of Light - the Ohr Ein Sof (Infinite Light) which the man could draw out to source his Primordial Light. However he was sacrificed in the war against Darkness which was a lost.
 
-When God went on to stabilise the world he attempted to create two 'seats' in his Tree of Life to continue the flow of Primordial Light by drawing out Infinite Light. The first light being made in God's image 
+When God went on to stabilise the world he attempted to create two 'seats' in his Tree of Life to continue the flow of Primordial Light by drawing out Infinite Light. The first true light being made in God's image  failed
 
 Notes
 - before existence - Infinite Light filled the space
