@@ -14,3 +14,5 @@ The birth of the universe was a mistake. Like the previous one it'd be on a time
 
 The vessels of the Tree called Sefirot were special. Unlike souls they possessed consciousness as they were emanations of God. Beings like Angels (direct products of each Sefirot) had bodies made of Light with Darkness embedded within
 
+Nesfhamah - Ruach ascends to this after death
+Ruach - a soul of light that gives form
