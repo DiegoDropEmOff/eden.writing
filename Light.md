@@ -12,7 +12,7 @@ When God went on to stabilise the world he attempted to create two 'seats' in hi
 
 The birth of the universe was a mistake. Like the previous one it'd be on a timer before takeover by Darkness. That's why God went on to create an order of 8 more pure (Primordial Light) beings in the Tree of Light. Everything would be connected to them as they would help keep it together through a less concentrated version Light done through hashpa'a (emitting) in shefa (flow). This prevented contamination and eventual dissolving from Light.
 
-The vessels of the Tree called Sefirot were special. Unlike souls they possessed consciousness as they were emanations of God. Beings like Angels (direct products of each Sefirot) had bodies made of Light with Darkness embedded within to prevent them from ascending upwards and to give
+The vessels of the Tree called Sefirot were special. Unlike souls they possessed consciousness as they were emanations of God. Beings like Angels (direct products of each Sefirot) had bodies made of Light with Darkness embedded within to prevent them from ascending upwards and to give humanity. 
 
 Nesfhamah - Ruach ascends to this after death
 Ruach - a soul of light that gives form
