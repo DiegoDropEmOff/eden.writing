@@ -1,6 +1,6 @@
 Pure Light | Primordial Light | Inflaton
 
-Inflaton was the catalyst to cr
+Inflaton w
 
 Notes
 - before existence - Infinite Light filled the space
