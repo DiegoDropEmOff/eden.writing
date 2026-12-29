@@ -1,4 +1,6 @@
-The form without form. Within the Qadmon Ark Kugelblitz Reactors were created to produce it. This machine was limited, requiring regular missions outside the Ark to obtain Primordial Light to keep the creation process going. Through the Breit-Wheeler and Bose-Einstein processes of their ancestors Primordial Light was converted into matter and a liquid. This was consumed to sustain the population. Since, body is a physically projected image of the soul individuals ended up dissolving and being absorbed by the Kugelblitz. 
+The form without form. Within the Qadmon Ark Kugelblitz Reactors were created to produce it. This machine was limited, requiring regular missions outside the Ark to obtain Primordial Light to keep the creation process going. Through the Breit-Wheeler and Bose-Einstein processes of their ancestors Primordial Light was converted into matter and a liquid. It is similar to soma as someone starts to feel
+
+This was consumed to sustain the population. Since, body is a physically projected image of the soul individuals ended up dissolving and being absorbed by the Kugelblitz. 
 
 The key to keeping the Kugelblitz Reactor was the consumption of souls. 
 
