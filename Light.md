@@ -19,4 +19,4 @@ In the end, God would find a way to draw on Infinite Light to fuel his systems. 
 Neshamah - Ruach ascends to this after death to enter Guf
 Ruach - a soul of light within humans that lets them have their body of Darkness
 Chayah - a soul in object, plants, animals etc.
-Yech
+Yechidah - 
