@@ -1,4 +1,3 @@
-God
 God of Light 
 Great White Sun 
 Invisible Light
