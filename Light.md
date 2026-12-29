@@ -6,7 +6,7 @@ Primordial Light was consumed to sustain the population as normal food and bever
 
 The key to keeping the Kugelblitz Reactor was the consumption of souls. It was renamed the Guf Treasury for the purpose of storing souls - through ejection or absorbing. The Ogdoad, masters of the Ark, planned to make the entire dead universe a Paradise. Saclas won over them with his wish to recreate the world from scratch using Primordial Light.
 
-With the resource being finite 
+With the resource being finite despite the mass scale it could be utilised at, 
 
 Notes
 - before existence - Infinite Light filled the space
