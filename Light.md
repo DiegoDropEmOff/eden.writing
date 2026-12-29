@@ -2,7 +2,7 @@ The form without form. Within the Qadmon Ark a Kugelblitz Reactor was created to
 
 It is similar to soma as someone starts to feel never happiness, peace, and ignorance.
 
-Primordial Light was consumed to sustain the population as normal food and beverage ran out. Since the body is a physically projected image of the soul, individuals ended up dissolving and being taken in by the Kugelblitz as it was the closet clongomeration of souls. Because Primordial Light are sparks of souls 'materialised'.
+Primordial Light was consumed to sustain the population as normal food and beverage ran out. Since the body is a physically projected image of the soul, individuals ended up dissolving and being taken in by the Kugelblitz as it was the closet clomgomeration of souls. Because Primordial Light are sparks of souls 'materialised'.
 
 The key to keeping the Kugelblitz Reactor was the consumption of souls. It was renamed the Guf Treasury for the purpose of storing souls - through ejection or absorbing.
 
