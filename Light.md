@@ -1,4 +1,4 @@
-The form without form. Within the Qadmon Ark Kugelblitz Reactors were created to produce it. Through the Breit-Wheeler and Bose-Einstein processes of their ancestors
+The form without form. Within the Qadmon Ark Kugelblitz Reactors were created to produce it. Through the Breit-Wheeler and Bose-Einstein processes of their ancestors Primordial Light was converted into matter and a liquid. 
 
 Notes
 - before existence - Infinite Light filled the space
