@@ -14,7 +14,7 @@ The birth of the universe was a mistake. Like the previous one it'd be on a time
 
 The vessels of the Tree called Sefirot were special. Unlike souls they possessed consciousness as they were emanations of God. Beings like Angels (direct products of each Sefirot) had bodies made of Light with Darkness embedded within to prevent them from ascending upwards and to give humanity. Humans (and all life by extension) were vessels of Darkness (klipot) injected with Light which purified them.
 
-In the end, God would find a way to draw on Infinite Light to fuel his systems. 
+In the end, God would find a way to draw on Infinite Light to fuel his systems. Unfortunately it would take a toll, which confined him to the Heavens (in the Second Epoch).
 
 Nesfhamah - Ruach ascends to this after death
 Ruach - a soul of light that gives form
