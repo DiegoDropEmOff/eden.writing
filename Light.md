@@ -1,6 +1,4 @@
-
-
-Inflaton w
+The form without form.
 
 Notes
 - before existence - Infinite Light filled the space
