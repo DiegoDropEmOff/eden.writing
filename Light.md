@@ -25,6 +25,8 @@
 		beings under the Sefirot that reside over domains (functions) of the world.
 	Wise Men: 
 		a group surrounding the Throne of God, to help advise and decide on important matters concerning his order.
+		Guf Treasury: 
+		previously named the Kugelblitz Reactor, this machine allows the birth and rebirth of souls through consuming then recycling.
 	Hashpa'a
 		the emission of Light from the Tree of Life down to entities that needs it. Similar to antennas sending signals.
 	Shefa
