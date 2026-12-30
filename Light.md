@@ -12,9 +12,9 @@
 	Yechidah: 
 		the unified soul substance of all things dead within Guf.
 	Neshamah: 
-		after death, a Ruach transform into this to enter Guf.
+		souls after death, a Ruach transform into this to enter Guf.
 	Ruach: 
-		the soul within humans that lets them have their body of Darkness.
+		the state a soul is within humans that lets them have their body of Darkness.
 	Nefesh: 
 		contains the Ruach which anchors it to the body of diluted Darkness
 	Chayah: 
