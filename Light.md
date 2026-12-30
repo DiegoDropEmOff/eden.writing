@@ -36,7 +36,7 @@
 	Metatron:
 		First being made of Ohr in the world. He is a near identical copy to the appearance of God. He is Sefirotic Angel of Keter. He is brother of Sandalphon.
 	Sandalphon:
-		Second being made of Ohr in the world. He was made a near identical copy to the appearance of God until the tzimtzum imploded him. Although he was put back together his face would never keep the same appearance. He Sefirotic Angel of Malkuth. He is brother of Metatron.
+		Second being made of Ohr in the world. He was made a near identical copy to the appearance of God until the tzimtzum imploded him. Although he was put back together his face would never keep the same appearance. He is Sefirotic Angel of Malkuth. He is brother of Metatron.
 
 ### History of Light
 
