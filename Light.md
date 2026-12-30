@@ -16,7 +16,7 @@
 	Chayah: 
 		a soul in objectas, plants, animals etc.
 	Masach:
-	The control for how much light enters a Kli.
+		the gateway control for how much light enters a Kli.
 	Kli: 
 		anything that holds light has this property.
 	Tikkun: 
