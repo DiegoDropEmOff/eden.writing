@@ -28,9 +28,9 @@
 	Tzimtzum: 
 		the filling of light in empty shells and spaces.
 	Aviut:
-		Egoistic desire and the weight of it on one's actions, thought, and life. Made from the Primeval Man's 
+		Egoistic desire and the weight of it on one's actions, thought, and life. Made from the Primeval Man's aviut.
 	Zakut:
-		Service to others, yourself, and God. The act of giving.
+		Service to others, yourself, and God. The act of giving. Made from the Primeval Man's zakut.
 	Sefirot: 
 		emanations of God set to lead cohort of Angels, ruler parts of his order, and be staples of the universe.
 	Angels: 
