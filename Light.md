@@ -27,6 +27,8 @@
 		remains, sparks of shattered souls.
 	Tzimtzum: 
 		the filling of light in empty shells and spaces.
+	Aviut:
+		
 	Sefirot: 
 		emanations of God set to lead cohort of Angels, ruler parts of his order, and be staples of the universe.
 	Angels: 
