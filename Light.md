@@ -26,7 +26,7 @@ Chayah - a soul in object, plants, animals etc.
 Yechidah - the unified soul substance of all things dead within Guf
 Kli - anything that holds light has this property
 Tikkun - remains, sparks of shattered souls
-Tzimtzum - 
+Tzimtzum - the filling of light in empty shells and spaces
 Sefirot - emanations of God set to lead cohort of Angels, ruler parts of his order, and be staples of the universe
 Angels - beings under the Sefirot that reside over domains (functions) of the world
 Wise Men - a group surrounding the Throne of God, to help advise and decide on important matters concerning his order
