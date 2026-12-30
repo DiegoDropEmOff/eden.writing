@@ -60,7 +60,7 @@
 	Ohr Pnimi:
 		The actual amount of Light that enters aviut.
 	Tzimtzum: 
-		the filling of light in empty shells and spaces.
+		the filling of light in empty shells (klipot) and spaces.
 	Klipot:
 		empty husks, shells of Darkness.
 	Humans:
