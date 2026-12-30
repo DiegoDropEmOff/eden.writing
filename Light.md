@@ -29,4 +29,6 @@ Sefirot - emanations of God set to lead cohort of Angels, ruler parts of his ord
 Angels - beings under the Sefirot that reside over domains (functions) of the world
 Wise Men - a group surrounding the Throne of God, to help advise and decide on important matters concerning his order
 
-All things that have light within them hold it in a structure called Kli. Everyone has a different sized chamber. They amount of Light that can be held can be increased. It's affected by aviut (weight of desire, egoistic desire). All have that. The Angels are different as they're filled with more zakut (service to others and God) than humans.
+All things that have light within them hold it in a structure called Kli. Everyone has a different sized chamber. They amount of Light that can be held can be increased. 
+
+It's affected by aviut (weight of desire, egoistic desire). All have that. The Angels are different as they're filled with more zakut (service to others and God) than humans.
