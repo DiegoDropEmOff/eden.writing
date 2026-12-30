@@ -46,7 +46,7 @@
 	Tikkun: 
 		remains, sparks of shattered souls.
 	Chiyah:
-		souless tikkun in non-antimated objects. Strong aviut from deceased humans can transform it into Nefesh.
+		soulless tikkun in non-inanimate objects. Strong aviut from deceased humans can transform it into Nefesh.
 	Aviut:
 		egoistic desire and the weight of it on one's actions, thought, and life. Made from the Primeval Man's aviut. Affects Magick strength.
 	Masach:
