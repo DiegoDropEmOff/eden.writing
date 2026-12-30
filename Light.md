@@ -80,4 +80,6 @@ Everything that contains light holds it within a structure known as a Kli. Every
 
 It can be affected by tzimtzum.
 
-After the First Epoch humans had their Kli generally restricted except for a few - who became part of the Church as practitioners of Magick to cleanse Darkness. It's affected by aviut. Humans have more stronger aviut, unlike the Angels are different as they're filled with more zakut than humans.
+After the First Epoch humans had their Kli generally restricted except for a few - who became part of the Church as practitioners of Magick to cleanse Darkness. It's affected by aviut. Humans have more stronger aviut, unlike the Angels which are filled with more zakut. 
+
+Aviut accepts Light. 
