@@ -30,7 +30,7 @@
 	Guf Treasury: 
 		previously named the Kugelblitz Reactor, this machine allows the birth and rebirth of souls through consuming then recycling.
 
-
+### Histry of Light
 
 Through the Breit-Wheeler and Bose-Einstein processes of their ancestors Primordial Light was converted into matter and a liquid. It is similar to Soma as someone starts to feel never-ending happiness, peace, and ignorance.
 
