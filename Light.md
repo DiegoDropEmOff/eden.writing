@@ -22,9 +22,10 @@ Ma'or - a less concentrated Primordial Light for everything within to live on
 Neshamah - Ruach ascends to this after death to enter Guf
 Ruach - a soul of light within humans that lets them have their body of Darkness
 Nefesh - contains the Ruach which anchors it to the body of diluted Darkness
-Kli - basic holder of light in anything
 Chayah - a soul in object, plants, animals etc.
 Yechidah - the unified soul substance of all things dead within Guf
+Kli - anything that holds light has this property
+
 Sefirot - emanations of God set to lead cohort of Angels, ruler parts of his order, and be staples of the universe
 Angels - beings under the Sefirot that reside over domains (functions) of the world
 Wise Men - a group surrounding the Throne of God, to help advise and decide on important matters concerning his order
