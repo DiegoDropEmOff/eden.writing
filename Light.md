@@ -16,7 +16,7 @@
 	Ruach: 
 		the state a soul is called within living humans.
 	Nefesh: 
-		contains the Ruach which anchors it to the body of diluted Darkness
+		contains the Ruach which anchors it to the body of diluted Darkness and material world.
 	Chayah: 
 		a soul in objectas, plants, animals etc.
 	Masach:
