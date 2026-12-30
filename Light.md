@@ -1,7 +1,8 @@
 ### Definitions
 	Ohr Ein Sof - Infinite Light, which existed before the world did and originated from beyond.
 	Ohr - Primordial Light is the light of souls that exists to sustain the world and feed down into Ma'or.
-	Ma'or - a less concentrated Primordial Light for everything within to live on; the unified soul substance of all things dead within Guf.
+	Ma'or - a less concentrated Primordial Light for everything within to live on
+	Yechidah - the unified soul substance of all things dead within Guf.
 	Kli - anything that contains light possesses this specific property.
 	Tikkun - remains, sparks of shattered souls.
 	Tzimtzum - the filling of light in empty shells and spaces.
