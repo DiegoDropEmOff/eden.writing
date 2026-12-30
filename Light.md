@@ -37,6 +37,8 @@
 		empty husks, shells of Darkness.
 	Wise Men: 
 		a group surrounding the Throne of God, to help advise and decide on important matters concerning his order.
+	Heavens:
+	
 	Guf Treasury: 
 		previously named the Kugelblitz Reactor, this machine allows the birth and rebirth of souls through consuming then recycling.
 	Saclas:
