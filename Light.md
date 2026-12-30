@@ -5,12 +5,18 @@
 	Yechidah: the unified soul substance of all things dead within Guf.
 	Neshamah: 
 		after death, a Ruach transform into this to enter Guf.
-	Ruach: the souk within humans that lets them have their body of Darkness.
-	Nefesh: contains the Ruach which anchors it to the body of diluted Darkness
-	Chayah: a soul in object, plants, animals etc.
-	Kli: anything that holds light has this property.
-	Tikkun: remains, sparks of shattered souls.
-	Tzimtzum: the filling of light in empty shells and spaces.
+	Ruach: 
+		the soul within humans that lets them have their body of Darkness.
+	Nefesh: 
+		contains the Ruach which anchors it to the body of diluted Darkness
+	Chayah: 
+		a soul in objectas, plants, animals etc.
+	Kli: 
+		anything that holds light has this property.
+	Tikkun: 
+		remains, sparks of shattered souls.
+	Tzimtzum: 
+		the filling of light in empty shells and spaces.
 	Sefirot: emanations of God set to lead cohort of Angels, ruler parts of his order, and be staples of the universe.
 	Angels: beings under the Sefirot that reside over domains (functions) of the world.
 	Wise Men: a group surrounding the Throne of God, to help advise and decide on important matters concerning his order.
