@@ -1,14 +1,14 @@
 ### Definitions
 	Ohr Ein Sof: 
-		Infinite Light, which existed before the world did and originated from beyond.
+		infinite Light, which existed before the world did and originated from beyond.
 	Ohr: 
-		Primordial Light is the light of souls that exists to sustain the world and feed down into Ma'or.
+		primordial Light is the light of souls that exists to sustain the world and feed down into Ma'or.
 	Ma'or: 
 		a less concentrated Primordial Light for everything within to live on.
 	Saclas:
 		A passenger on the Qadmon Ark. He worked for the Ogdoad as their foremost assisant in Primordial Light collection. This was God before he was God.
 	God:
-		Creator of the world. King of Kings, Light of Lights. Ruler of everything. He is responsible for the systems that hold the current order together. He no longer exists as himself, the role is served by his proxy, Metatron in rotation with Sandalphon.
+		creator of the world. King of Kings, Light of Lights. Ruler of everything. He is responsible for the systems that hold the current order together. He no longer exists as himself, the role is served by his proxy, Metatron in rotation with Sandalphon.
 	The Primeval Man:
 		cosmic blueprint of man and Angels. True being that was able to simultaneously hold and control Light and Darkness. Was sacrificed in the war against Darkness, with his only remains his zakut and aviut used for future creations.
 	Heavens:
@@ -48,17 +48,17 @@
 	Chiyah:
 		souless tikkun in non-antimated objects. Strong aviut from deceased humans can transform it into Nefesh.
 	Aviut:
-		Egoistic desire and the weight of it on one's actions, thought, and life. Made from the Primeval Man's aviut. Affects Magick strength.
+		egoistic desire and the weight of it on one's actions, thought, and life. Made from the Primeval Man's aviut. Affects Magick strength.
 	Masach:
 		the gateway control for how much light empowers a aviut.
 	Zakut:
-		Service to others, yourself, and God. The act of giving. Made from the Primeval Man's zakut. Affects Magick learning.
+		service to others, yourself, and God. The act of giving. Made from the Primeval Man's zakut. Affects Magick learning.
 	Ohr Yashar:
-		Direct Light that hits aviut.
+		direct Light that hits aviut.
 	Ohr Chozer:
-		Light that is reflected and covers a humans as minor protection against Darkness corrosion. More resistant for Magick users.
+		light that is reflected and covers a humans as minor protection against Darkness corrosion. More resistant for Magick users.
 	Ohr Pnimi:
-		The actual amount of Light that enters aviut.
+		the actual amount of Light that enters aviut.
 	Tzimtzum: 
 		the filling of light in empty shells (klipot) and spaces.
 	Klipot:
