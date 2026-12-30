@@ -34,7 +34,7 @@
 	Metatron:
 		First being made of Primordial Light in world. He is made near identical to the appearance of God. He holds the Sefirot of Keter.
 	Sandalphon:
-	
+		Second being made of Primordial Light
 
 ### History of Light
 
