@@ -6,7 +6,7 @@
 	Ma'or: 
 		a less concentrated Primordial Light for everything within to live on.
 	Hashpa'a
-		
+		The emission of Light fro
 	Yechidah: 
 		the unified soul substance of all things dead within Guf.
 	Neshamah: 
