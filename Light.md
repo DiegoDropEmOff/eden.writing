@@ -1,3 +1,20 @@
+### Definitions
+	Ohr Ein Sof - Infinite Light which existed before the world even did and originating from beyond
+	Ohr - Primordial Light is the light of souls that exists to sustain the world and feed down into Ma'or
+	Ma'or - a less concentrated Primordial Light for everything within to live on
+	Neshamah - Ruach ascends to this after death to enter Guf
+	Ruach - a soul of light within humans that lets them have their body of Darkness
+	Nefesh - contains the Ruach which anchors it to the body of diluted Darkness
+	Chayah - a soul in object, plants, animals etc.
+	Yechidah - the unified soul substance of all things dead within Guf
+	Kli - anything that holds light has this property
+	Tikkun - remains, sparks of shattered souls
+	Tzimtzum - the filling of light in empty shells and spaces
+	Sefirot - emanations of God set to lead cohort of Angels, ruler parts of his order, and be staples of the universe
+	Angels - beings under the Sefirot that reside over domains (functions) of the world
+	Wise Men - a group surrounding the Throne of God, to help advise and decide on important matters concerning his order
+	Guf Treasury - previously named the Kugelblitz Reactor, this machine allows the birth and rebirth of souls through consuming then recycling
+
 The form without form. Within the Qadmon Ark, a Kugelblitz Reactor was created to produce it. This machine was limited, requiring regular missions outside the Ark to obtain Primordial Light (Ohr) from Darkness to keep production going. They were found there as Primordial Light are tikkun (sparks) of souls (Neshamah) visually 'materialised' and as the surroundings were the state of the universe after its death. 
 
 Through the Breit-Wheeler and Bose-Einstein processes of their ancestors Primordial Light was converted into matter and a liquid. It is similar to Soma as someone starts to feel never-ending happiness, peace, and ignorance.
@@ -15,22 +32,6 @@ The birth of the universe was a mistake. Like the previous one it'd be on a time
 The vessels of the Tree called the Sefirot were special. Unlike souls they possessed consciousness as they were emanations of God. Beings like Angels (direct products of each Sefirot) had bodies made of Light with Darkness embedded within to prevent them from ascending upwards and to give humanity. Humans (and all life by extension) were shells of Darkness (klipot) injected with Light which purified them.
 
 In the end, God would find a way to draw on Infinite Light to fuel his systems. Unfortunately it would take a toll, which confined him to the Heavens (in the Second Epoch). In his stead the Wise Men (automations powered by Infinite Light) would give judgement in his capacity to properly do so.
-
-Ohr Ein Sof - Infinite Light which existed before the world even did and originating from beyond
-Ohr - Primordial Light is the light of souls that exists to sustain the world and feed down into Ma'or
-Ma'or - a less concentrated Primordial Light for everything within to live on
-Neshamah - Ruach ascends to this after death to enter Guf
-Ruach - a soul of light within humans that lets them have their body of Darkness
-Nefesh - contains the Ruach which anchors it to the body of diluted Darkness
-Chayah - a soul in object, plants, animals etc.
-Yechidah - the unified soul substance of all things dead within Guf
-Kli - anything that holds light has this property
-Tikkun - remains, sparks of shattered souls
-Tzimtzum - the filling of light in empty shells and spaces
-Sefirot - emanations of God set to lead cohort of Angels, ruler parts of his order, and be staples of the universe
-Angels - beings under the Sefirot that reside over domains (functions) of the world
-Wise Men - a group surrounding the Throne of God, to help advise and decide on important matters concerning his order
-Guf Treasury - previously named the Kugelblitz Reactor, this machine allows the birth and rebirth of souls through consuming then recycling
 
 All things that have light within them hold it in a structure called Kli. Everyone has a different sized chamber. They amount of Light that can be held can be increased. Pure lustful desire can reduced it. Taking in higher energy not suited for your vessel can shatter it. It can be affected by tzimtzum. After First Epoch humans had their Kli generally restricted except for a few - who became part of the Church as practitioners of Magick to cleanse Darkness.
 
