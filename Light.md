@@ -20,7 +20,7 @@
 	Chayah: 
 		 tikkun of the Primeval Man's Light that flows in some humans, energising the ability to do Magick.
 	Chiyah:
-		souless tikkun 
+		souless tikkun in non-antimated objects. 
 	Masach:
 		the gateway control for how much light enters a Kli.
 	Kli: 
