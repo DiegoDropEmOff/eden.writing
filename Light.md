@@ -8,7 +8,7 @@
 	Sefirot - emanations of God set to lead a cohort of angels, rule parts of His order, and be staples of the universe.
 	Angels - beings under the Sefirot that reside over domains (functions) of the world.
 	Wise Men - a group surrounding the Throne of God, to help advise and decide on important matters concerning his order.
-	Guf Treasury - previously named the Kugelblitz Reactor, this machine allows the birth and rebirth of souls through consuming then recycling.
+	Guf Treasury - previously named the Kugelblitz Reactor, this machine allows the birth and rebirth of souls through consuming and then recycling them.
 
 The form without form. Within the Qadmon Ark, a Kugelblitz Reactor was created to produce it. This machine was limited, requiring regular missions outside the Ark to obtain Primordial Light (Ohr) from Darkness to keep production going. They were found there as Primordial Light are tikkun (sparks) of souls (Neshamah) visually 'materialised' and as the surroundings were the state of the universe after its death. 
 
