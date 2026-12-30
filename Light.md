@@ -15,6 +15,10 @@
 		First being made of Ohr in the world. He is a near identical copy to the appearance of God. He is Sefirotic Angel of Keter. He is brother of Sandalphon.
 	Sandalphon:
 		Second being made of Ohr in the world. He was made a near identical copy to the appearance of God until the tzimtzum imploded him. Although he was put back together his face would never keep the same appearance. He is Sefirotic Angel of Malkuth. He is brother of Metatron.
+	Sefirot: 
+		emanations of God set to lead cohort of Angels, ruler parts of his order, and be staples of the universe.
+	Angels: 
+		beings under the Sefirot that reside over domains (functions) of the world.
 	Hashpa'a
 		the emission of Light from the Tree of Life down to entities that needs it. Similar to antennas sending signals.
 	Shefa
