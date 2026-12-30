@@ -19,8 +19,6 @@
 		the state a soul is called within living humans. Mind & consciousness of the soul.
 	Nefesh: 
 		connected the Ruach which anchors it to the body of diluted Darkness and material world. Physical expressions of the soul. Animals and plants exclusively have this type of soul only. Sometimes buildings can be affected by the dead or negative human aviut to have this.
-	Masach:
-		the gateway control for how much light empowers a aviut.
 	Kli: 
 		anything that holds light has this property.
 	Tikkun: 
@@ -31,6 +29,8 @@
 		the filling of light in empty shells and spaces.
 	Aviut:
 		Egoistic desire and the weight of it on one's actions, thought, and life. Made from the Primeval Man's aviut. Affects Magick strength.
+	Masach:
+		the gateway control for how much light empowers a aviut.
 	Zakut:
 		Service to others, yourself, and God. The act of giving. Made from the Primeval Man's zakut. Affects Magick learning.
 	Ohr Yashar:
