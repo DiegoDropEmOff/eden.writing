@@ -1,4 +1,4 @@
-The form without form. Within the Qadmon Ark, a Kugelblitz Reactor was created to produce it. This machine was limited, requiring regular missions outside the Ark to obtain Primordial Light (Ohr) from Darkness to keep production going. They were found there as Primordial Light are sparks of souls (Neshamah) visually 'materialised' and as the surroundings were the state of the universe after its death. 
+The form without form. Within the Qadmon Ark, a Kugelblitz Reactor was created to produce it. This machine was limited, requiring regular missions outside the Ark to obtain Primordial Light (Ohr) from Darkness to keep production going. They were found there as Primordial Light are tikkun (sparks) of souls (Neshamah) visually 'materialised' and as the surroundings were the state of the universe after its death. 
 
 Through the Breit-Wheeler and Bose-Einstein processes of their ancestors Primordial Light was converted into matter and a liquid. It is similar to Soma as someone starts to feel never-ending happiness, peace, and ignorance.
 
