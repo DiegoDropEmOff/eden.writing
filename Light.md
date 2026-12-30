@@ -19,14 +19,14 @@
 		the state a soul is called within living humans. Mind & consciousness of the soul.
 	Nefesh: 
 		connected the Ruach which anchors it to the body of diluted Darkness and material world. Physical expressions of the soul. Animals and plants exclusively have this type of soul only. Sometimes buildings can be affected by the dead or negative human aviut to have this.
-	Chiyah:
-		souless tikkun in non-antimated objects. Strong aviut from deceased humans can transform it into Nefesh.
 	Masach:
 		the gateway control for how much light empowers a aviut.
 	Kli: 
 		anything that holds light has this property.
 	Tikkun: 
 		remains, sparks of shattered souls.
+	Chiyah:
+		souless tikkun in non-antimated objects. Strong aviut from deceased humans can transform it into Nefesh.
 	Tzimtzum: 
 		the filling of light in empty shells and spaces.
 	Aviut:
