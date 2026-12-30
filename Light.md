@@ -45,7 +45,8 @@
 		A passenger on the Qadmon Ark. He worked for the Ogdoad as their foremost assisant in Primordial Light collection. This was God before he was God.
 	God:
 		Creator of the world. King of Kings, Light of Lights. Ruler of everything. He is responsible for the systems that hold the current order together. He no longer exists as himself, the role is served by his proxy, Metatron in rotation with Sandalphon.
-	The Prim
+	The Primeval Man:
+		
 	Metatron:
 		First being made of Ohr in the world. He is a near identical copy to the appearance of God. He is Sefirotic Angel of Keter. He is brother of Sandalphon.
 	Sandalphon:
