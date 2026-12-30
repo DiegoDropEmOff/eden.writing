@@ -30,6 +30,8 @@
 	Guf Treasury: 
 		previously named the Kugelblitz Reactor, this machine allows the birth and rebirth of souls through consuming then recycling.
 
+
+
 Through the Breit-Wheeler and Bose-Einstein processes of their ancestors Primordial Light was converted into matter and a liquid. It is similar to Soma as someone starts to feel never-ending happiness, peace, and ignorance.
 
 Primordial Light was consumed to sustain the population as normal food and beverage ran out. Since the body is a physically projected image of the soul, individuals ended up dissolving and being taken in by the Kugelblitz Reactor as it was the closest conglomeration of souls.
