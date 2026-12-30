@@ -14,7 +14,7 @@
 	Neshamah: 
 		souls after death, a Ruach transform into this to enter Guf.
 	Ruach: 
-		the state a soul is within humans that lets them have their body of Darkness.
+		the state a soul is within humans.
 	Nefesh: 
 		contains the Ruach which anchors it to the body of diluted Darkness
 	Chayah: 
