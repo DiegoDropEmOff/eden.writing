@@ -56,7 +56,7 @@
 	Ohr Yashar:
 		direct Light that hits aviut.
 	Ohr Chozer:
-		reflected light that provides to humans minor protection against Darkness corrosion. More resistant for Magick users.
+		reflected light that provides to humans minor protection from Darkness corrosion against theur bodies. More resistant for Magick users.
 	Ohr Pnimi:
 		the actual amount of Light that enters aviut.
 	Tzimtzum: 
