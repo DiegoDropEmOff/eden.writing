@@ -11,12 +11,12 @@
 		the flow of Light into entities. Like devices accepting a connection.
 	Yechidah: 
 		the unified soul substance of all things dead within Guf.
-	Ruach: 
-		the state a soul is called within living humans. Mind & consciousness of the soul.
 	Chayah: 
 		 tikkun of the Primeval Man's Light that flows in some humans, energising the ability to do Magick.
 	Neshamah: 
 		souls after death, a Ruach transform into this to enter Guf.
+	Ruach: 
+		the state a soul is called within living humans. Mind & consciousness of the soul.
 	Nefesh: 
 		connected the Ruach which anchors it to the body of diluted Darkness and material world. Physical expressions of the soul. Animals and plants exclusively have this type of soul only. Sometimes buildings can be affected by the dead or negative human aviut to have this.
 	Chiyah:
