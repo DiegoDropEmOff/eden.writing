@@ -32,7 +32,7 @@
 	Angels: 
 		beings under the Sefirot that reside over domains (functions) of the world.
 	Humans:
-		Klipot with siuld
+		Klipot with souls and the shefa of Light in their body.
 	Klipot:
 		empty husks, shells of Darkness.
 	Wise Men: 
