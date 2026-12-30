@@ -6,7 +6,9 @@
 	Ma'or: 
 		a less concentrated Primordial Light for everything within to live on.
 	Hashpa'a
-		the emission of Light from the Tree of Life down to beings
+		the emission of Light from the Tree of Life down to entities that needs it. Similar to antennas sending signals.
+	Shefa
+		the flow of Light into entities. Like devices 
 	Yechidah: 
 		the unified soul substance of all things dead within Guf.
 	Neshamah: 
