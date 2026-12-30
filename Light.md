@@ -88,6 +88,6 @@ Everything that contains light holds it within a structure known as a Kli. Every
 
 It can be affected by tzimtzum.
 
-After the First Epoch humans had their kli restricted except for a few. They join the Church as practitioners of Magick to cleanse Darkness. It's affected by aviut. Humans have a more dominant aviut, unlike the Angels which are filled with more zakut. 
+After the First Epoch humans had their kli restricted except for a few. They join the Church, with the blessing of Angels, as practitioners of Magick to cleanse Darkness. It's affected by aviut. Humans have a more dominant aviut, unlike the Angels which are filled with more zakut. 
 
 Aviut accepts Light. The Ohr Yashar can become Ohr Chozer which wraps as a sort of protective shield against the Darkness corroded areas. The amount that is received is Ohr Pnimi.
