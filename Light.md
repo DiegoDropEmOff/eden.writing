@@ -34,7 +34,7 @@
 	Metatron:
 		First being made of Ohr in the world. He is a near identical copy to the appearance of God. He holds the Sefirot of Keter.
 	Sandalphon:
-		Second being made of Ohr in the world. He was made a near identical copy to the appearance of God until the tzimtzum imploded him. Although he was spit back together his face 
+		Second being made of Ohr in the world. He was made a near identical copy to the appearance of God until the tzimtzum imploded him. Although he was spit back together his face would not 
 
 ### History of Light
 
