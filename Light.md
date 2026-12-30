@@ -34,6 +34,8 @@
 	Zakut:
 		Service to others, yourself, and God. The act of giving. Made from the Primeval Man's zakut. Affects Magick learning.
 	Ohr Yashar:
+		Direct Light that hits aviut.
+	Ohr Chozer:
 		
 	Sefirot: 
 		emanations of God set to lead cohort of Angels, ruler parts of his order, and be staples of the universe.
