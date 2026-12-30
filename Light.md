@@ -32,7 +32,7 @@
 	Saclas:
 		A passenger on the Qadmon Ark. He worked for the Ogdoad as their foremost assisant in Primordial Light collection. This was God before he was God.
 	God:
-		Creator of the world. King of Kings, Light of Lights. 
+		Creator of the world. King of Kings, Light of Lights. Ruler of everything.
 	Metatron:
 		First being made of Ohr in the world. He is a near identical copy to the appearance of God. He is Sefirotic Angel of Keter.
 	Sandalphon:
