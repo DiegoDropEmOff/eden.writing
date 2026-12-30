@@ -32,9 +32,9 @@
 	Saclas:
 		A passenger on the Qadmon Ark. He worked for the Ogdoad as their foremost assisant in Primordial Light collection. This was God before he was God.
 	Metatron:
-		First being made of Ohr in the world. He is a near identical copy to the appearance of God. He is Sefirot of Keter.
+		First being made of Ohr in the world. He is a near identical copy to the appearance of God. He is Sefirotic Angel of Keter.
 	Sandalphon:
-		Second being made of Ohr in the world. He was made a near identical copy to the appearance of God until the tzimtzum imploded him. Although he was put back together his face would never keep the same appearance. He
+		Second being made of Ohr in the world. He was made a near identical copy to the appearance of God until the tzimtzum imploded him. Although he was put back together his face would never keep the same appearance. He Sefirotic Angel of Malkuth.
 
 ### History of Light
 
