@@ -26,3 +26,4 @@ Yechidah - the unified soul substance of all things dead within Guf
 Sefirot - emanations of God set to lead cohort of Angels, ruler parts of his order, and be staples of the universe
 Angels - beings under the Sefirot that reside over domains (functions) of the world
 Wise Men - a group surrounding the Throne of God, to help advise and decide on important matters concerning his order
+
