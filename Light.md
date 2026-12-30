@@ -28,7 +28,7 @@
 	Tzimtzum: 
 		the filling of light in empty shells and spaces.
 	Aviut:
-		Egoistic desire and the weight of it on one's actions, thought, and life.
+		Egoistic desire and the weight of it on one's actions, thought, and life. Made from the Primeval Man's 
 	Zakut:
 		Service to others, yourself, and God. The act of giving.
 	Sefirot: 
