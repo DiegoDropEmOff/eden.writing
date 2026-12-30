@@ -32,7 +32,7 @@
 	Aviut:
 		Egoistic desire and the weight of it on one's actions, thought, and life. Made from the Primeval Man's aviut. Affects Magick strength.
 	Zakut:
-		Service to others, yourself, and God. The act of giving. Made from the Primeval Man's zakut. Affects Magick 
+		Service to others, yourself, and God. The act of giving. Made from the Primeval Man's zakut. Affects Magick learning.
 	Sefirot: 
 		emanations of God set to lead cohort of Angels, ruler parts of his order, and be staples of the universe.
 	Angels: 
@@ -80,6 +80,4 @@ Everything that contains light holds it within a structure known as a Kli. Every
 
 It can be affected by tzimtzum.
 
-After the First Epoch humans had their Kli generally restricted except for a few - who became part of the Church as practitioners of Magick to cleanse Darkness.
-
-It's affected by aviut. Humans. The Angels are different as they're filled with more zakut than humans.
+After the First Epoch humans had their Kli generally restricted except for a few - who became part of the Church as practitioners of Magick to cleanse Darkness. It's affected by aviut. Humans. The Angels are different as they're filled with more zakut than humans.
