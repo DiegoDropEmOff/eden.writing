@@ -32,7 +32,7 @@
 	Saclas:
 		A passenger on the Qadmon Ark. He worked for the Ogdoad as their foremost assisant in Primordial Light collection. This was God before he was God.
 	Metatron:
-		First being made of 
+		First being made of Primordial Light
 
 ### History of Light
 
