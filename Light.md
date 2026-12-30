@@ -64,7 +64,7 @@ The birth of the universe was a mistake. Like the previous one it'd be on a time
 
 The vessels of the Tree called the Sefirot were special. Unlike souls they possessed consciousness as they were emanations of God. Beings like Angels had bodies made of Light with Darkness embedded within to prevent them from ascending upwards and to give humanity. Humans were shells of Darkness injected with Light which purified them.
 
-In the end, God would find a way to draw on Infinite Light to fuel his systems. Unfortunately it would take a toll, which confined him to the Heavens (in the Second Epoch). In his stead the Wise Men (automations powered by Infinite Light) would give judgement in his capacity to properly do so.
+In the end, God would find a way to draw on Infinite Light to fuel his systems. Unfortunately it would take a toll, which confined him to the Heavens. In his stead the Wise Men would give judgement in his capacity to properly do so.
 
 All things that have light within them hold it in a structure called Kli. Everyone has a different sized chamber. They amount of Light that can be held can be increased. Pure lustful desire can reduced it. Taking in higher energy not suited for your vessel can shatter it. It can be affected by tzimtzum. After First Epoch humans had their Kli generally restricted except for a few - who became part of the Church as practitioners of Magick to cleanse Darkness.
 
