@@ -49,10 +49,6 @@
 		The actual amount of Light that enters aviut.
 	Tzimtzum: 
 		the filling of light in empty shells and spaces.
-	Sefirot: 
-		emanations of God set to lead cohort of Angels, ruler parts of his order, and be staples of the universe.
-	Angels: 
-		beings under the Sefirot that reside over domains (functions) of the world.
 	Klipot:
 		empty husks, shells of Darkness.
 	Humans:
