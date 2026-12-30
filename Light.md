@@ -58,7 +58,7 @@ When God went on to stabilise the world he attempted to create two 'seats' in hi
 
 The birth of the universe was a mistake. Like the previous one it'd be on a timer before takeover by Darkness. That's why God went on to create an order of 8 more pure beings in the Tree of Life. Everything would be connected to them as they would help keep it together through a less concentrated version called Ma'or done through hashpa'a in shefa. This prevented contamination and eventual dissolving from Light.
 
-The vessels of the Tree called the Sefirot were special. Unlike souls they possessed consciousness as they were emanations of God. Beings like Angels (direct products of each Sefirot) had bodies made of Light with Darkness embedded within to prevent them from ascending upwards and to give humanity. Humans (and all life by extension) were shells of Darkness (klipot) injected with Light which purified them.
+The vessels of the Tree called the Sefirot were special. Unlike souls they possessed consciousness as they were emanations of God. Beings like Angels had bodies made of Light with Darkness embedded within to prevent them from ascending upwards and to give humanity. Humans (and all life by extension) were shells of Darkness (klipot) injected with Light which purified them.
 
 In the end, God would find a way to draw on Infinite Light to fuel his systems. Unfortunately it would take a toll, which confined him to the Heavens (in the Second Epoch). In his stead the Wise Men (automations powered by Infinite Light) would give judgement in his capacity to properly do so.
 
