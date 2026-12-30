@@ -28,7 +28,7 @@ Yechidah - the unified soul substance of all things dead within Guf
 Sefirot - emanations of God set to lead cohort of Angels, ruler parts of his order, and be staples of the universe
 Angels - beings under the Sefirot that reside over domains (functions) of the world
 Wise Men - a group surrounding the Throne of God, to help advise and decide on important matters concerning his order
-Guf Treasury - 
+Guf Treasury - previously named the Kugelblitz Reactor, 
 
 All things that have light within them hold it in a structure called Kli. Everyone has a different sized chamber. They amount of Light that can be held can be increased. Pure lustful desire can reduced it. Taking in higher energy not suited for your vessel can shatter it. It can be affected by tzimtzum. After First Epoch humans had their Kli generally restricted except for a few - who became part of the Church.
 
