@@ -37,7 +37,8 @@
 		Direct Light that hits aviut.
 	Ohr Chozer:
 		Light that is reflected and covers a humans as minor protection against Darkness corrosion. More resistant for Magick users.
-	Ohr 
+	Ohr Pnimi:
+		The actual amount of Light that enters aviut.
 	Sefirot: 
 		emanations of God set to lead cohort of Angels, ruler parts of his order, and be staples of the universe.
 	Angels: 
