@@ -32,7 +32,9 @@
 	Saclas:
 		A passenger on the Qadmon Ark. He worked for the Ogdoad as their foremost assisant in Primordial Light collection. This was God before he was God.
 	Metatron:
-		First being made of Primordial Light in the universe 
+		First being made of Primordial Light in world. He is made near identical to the appearance of God. He holds the Sefirot of Keter.
+	Sandalphon:
+	
 
 ### History of Light
 
