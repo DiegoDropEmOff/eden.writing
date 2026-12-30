@@ -43,10 +43,10 @@
 		emanations of God set to lead cohort of Angels, ruler parts of his order, and be staples of the universe.
 	Angels: 
 		beings under the Sefirot that reside over domains (functions) of the world.
-	Humans:
-		Klipot with souls and the shefa of Light in their body.
 	Klipot:
 		empty husks, shells of Darkness.
+	Humans:
+		Klipot with souls and the shefa of Light in their body.
 	Wise Men: 
 		a group surrounding the Throne of God, to help advise and decide on important matters concerning his order.
 	Heavens:
