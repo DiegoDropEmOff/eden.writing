@@ -20,7 +20,7 @@
 	Sandalphon:
 		Second being made of Ohr in the world. He was made a near identical copy to the appearance of God until the tzimtzum imploded him. Although he was put back together his face would never keep the same appearance. He is Sefirotic Angel of Malkuth. He is brother of Metatron.
 	Tree of Life
-		The internal wiring and components which Light uses to form and sustain the world. Made of ten attributes that are 'faces' of God with many responsibiltiies under them.
+		The internal wiring and components which Light uses to form and sustain the world. Made of ten attributes called Sefirot which are 'faces' of God, with many responsibiltiies under their own rule and 
 	Sefirot: 
 		emanations of God set to lead cohort of Angels, ruler parts of his order, and be staples of the universe.
 	Angels: 
