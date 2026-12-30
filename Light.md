@@ -61,10 +61,6 @@
 		empty husks, shells of Darkness.
 	Humans:
 		Klipot with souls and the shefa of Light in their body.
-	Wise Men: 
-		a group surrounding the Throne of God, to help advise and decide on important matters concerning his order.
-	Heavens:
-		A separate realm with various parts to it. God's Kingdom of Light, where the planets & stars, home for most divine creations.
 	Guf Treasury: 
 		previously named the Kugelblitz Reactor, this machine allows the birth and rebirth of souls through consuming then recycling.
 
