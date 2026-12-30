@@ -34,7 +34,7 @@
 	Metatron:
 		First being made of Ohr in the world. He is made near identical to the appearance of God. He holds the Sefirot of Keter.
 	Sandalphon:
-		Second being made of Ohr in the world. He was a
+		Second being made of Ohr in the world. He was made 
 
 ### History of Light
 
