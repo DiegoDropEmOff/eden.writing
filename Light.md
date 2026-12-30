@@ -37,6 +37,8 @@
 		Light that is reflected and covers a humans as minor protection against Darkness corrosion. More resistant for Magick users.
 	Ohr Pnimi:
 		The actual amount of Light that enters aviut.
+	Tzimtzum: 
+		the filling of light in empty shells and spaces.
 	Sefirot: 
 		emanations of God set to lead cohort of Angels, ruler parts of his order, and be staples of the universe.
 	Angels: 
