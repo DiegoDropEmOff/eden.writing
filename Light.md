@@ -74,6 +74,6 @@ The vessels of the Tree called the Sefirot were special. Unlike souls they posse
 
 In the end, God would find a way to draw on Infinite Light to fuel his systems. Unfortunately it would take a toll, which confined him to the Heavens. In his stead the Wise Men would give judgement in his capacity to properly do so.
 
-All things that have light within them hold it in a structure called a Kli. Everyone has a differently sized chamber. The amount of Light that can be held can be increased. Pure lustful desire can reduce it. Taking in higher energy not suited for your vessel can shatter it.It can be affected by tzimtzum. After the First Epoch humans had their Kli generally restricted except for a few - who became part of the Church as practitioners of Magick to cleanse Darkness.
+Everything that contains light holds it within a structure known as a Kli. Every individual has a chamber of a unique size, though the capacity to hold light can be expanded. Pure, lustful desire can diminish this capacity, and attempting to contain energy that exceeds the vessel's capability may cause it to shatter.It can be affected by tzimtzum. After the First Epoch humans had their Kli generally restricted except for a few - who became part of the Church as practitioners of Magick to cleanse Darkness.
 
 It's affected by aviut. Humans. The Angels are different as they're filled with more zakut than humans.
