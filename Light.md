@@ -6,7 +6,7 @@
 	Ma'or: 
 		a less concentrated Primordial Light for everything within to live on.
 	Saclas:
-		A passenger on the Qadmon Ark. He worked for the Ogdoad as their foremost assistant in Primordial Light collection. This was God before he was God.
+		A passenger on the Qadmon Ark. He worked for the Ogdoad as their foremost assistant in the collection of Primordial Light. This was God before he was God.
 	God:
 		creator of the world. King of Kings, Light of Lights. Ruler of everything. He is responsible for the systems that hold the current order together. He no longer exists as himself, the role is served by his proxy, Metatron in rotation with Sandalphon.
 	The Primeval Man:
