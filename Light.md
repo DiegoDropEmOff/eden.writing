@@ -46,9 +46,9 @@ Through the Breit-Wheeler and Bose-Einstein processes of their ancestors Primord
 
 Primordial Light was consumed to sustain the population as normal food and beverage ran out. Since the body is a physically projected image of the soul, individuals ended up dissolving and being taken in by the Kugelblitz Reactor as it was the closest conglomeration of souls.
 
-The key to keeping the Kugelblitz going was the consumption of souls. It was repurposed for the storing souls - through ejection or absorbing. The Ogdoad, masters of the Ark, planned to make the entire dead universe a Paradise. Saclas won over them, and enacted his desire to recreate the world from scratch using Primordial Light.
+The key to keeping the Kugelblitz going was the consumption of souls. It was repurposed for the storing souls - through ejection or absorbing. The Ogdoad, masters of the Ark, planned to make the entire dead universe a Paradise. Saclas won over them, and enacted his desire to recreate the world from scratch using Ohr.
 
-With the resource being finite despite the mass scale it could be utilised at, God went on to experiment creating unlimited sources. The Primeval Man was the perfect union between the forces of Light and Dark as they infinitely destroyed and recreated the other in balance. The creation had the ability to draw on the origin of Primordial Light, Infinite Light, to source himself. However he was sacrificed in the war against Darkness which was a lost. All that remained 
+With the resource being finite despite the mass scale it could be utilised at, God went on to experiment creating unlimited sources. The Primeval Man was the perfect union between the forces of Light and Dark as they infinitely destroyed and recreated the other in balance. The creation had the ability to draw on the origin of Ohr, Ohr Ein Sof, to source himself. However he was sacrificed in the war against Darkness which was a lost. All that remained 
 
 When God went on to stabilise the world he attempted to create two 'seats' in his Tree of Life to continue the flow of Primordial Light by drawing out Infinite Light. The first true light being made in God's image failed. Through tzimtzum, pouring Primordial Light into Darkness to dilute, was the second being. The modern universe was marked by his birth. Although his pieces had to be scavenged and put back together.
 
