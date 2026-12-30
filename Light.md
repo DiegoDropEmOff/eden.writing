@@ -63,8 +63,6 @@
 		empty husks, shells of Darkness.
 	Humans:
 		Klipot with souls and the shefa of Light in their body.
-	Guf Treasury: 
-		previously named the Kugelblitz Reactor, this machine allows the birth and rebirth of souls through consuming then recycling.
 
 ### History of Light
 
