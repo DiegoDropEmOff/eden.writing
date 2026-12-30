@@ -18,7 +18,7 @@
 	Nefesh: 
 		connected the Ruach which anchors it to the body of diluted Darkness and material world. Physical expressions of the soul. This is what non-humans and Angels have.
 	Chayah: 
-		 sparks of Infinity Light that flows in some humans, energising the ability to do Magick.
+		 tikkun of the Primeval Man's Light that flows in some humans, energising the ability to do Magick.
 	Masach:
 		the gateway control for how much light enters a Kli.
 	Kli: 
