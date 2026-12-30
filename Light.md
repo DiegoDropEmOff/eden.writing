@@ -21,7 +21,7 @@ Ohr - Primordial Light is the light of souls that exists to sustain the world an
 Ma'or - a less concentrated Primordial Light for everything within to live on
 Neshamah - Ruach ascends to this after death to enter Guf
 Ruach - a soul of light within humans that lets them have their body of Darkness
-Nefesh - acts as a container for the Ruach and 
+Nefesh - acts as a container for the Ruach and Light
 Chayah - a soul in object, plants, animals etc.
 Yechidah - the unified soul substance of all things dead within Guf
 Sefirot - emanations of God set to lead cohort of Angels, ruler parts of his order, and be staples of the universe
