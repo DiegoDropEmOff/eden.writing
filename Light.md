@@ -28,6 +28,8 @@
 	Tzimtzum: 
 		the filling of light in empty shells and spaces.
 	Aviut:
+		Egoistic desire and the weight of it on one's actions, thought, and life.
+	Zakut:
 		
 	Sefirot: 
 		emanations of God set to lead cohort of Angels, ruler parts of his order, and be staples of the universe.
