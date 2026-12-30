@@ -38,7 +38,7 @@
 	Wise Men: 
 		a group surrounding the Throne of God, to help advise and decide on important matters concerning his order.
 	Heavens:
-		A separate world with various parts to it. It's where many Angels live and we're born
+		A separate world with various parts to it. It's God's Kingdom of Light
 	Guf Treasury: 
 		previously named the Kugelblitz Reactor, this machine allows the birth and rebirth of souls through consuming then recycling.
 	Saclas:
