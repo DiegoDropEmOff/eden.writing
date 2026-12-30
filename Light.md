@@ -1,19 +1,19 @@
 ### Definitions
-	Ohr Ein Sof - Infinite Light, which existed before the world did and originated from beyond.
-	Ohr - Primordial Light is the light of souls that exists to sustain the world and feed down into Ma'or.
-	Ma'or - a less concentrated Primordial Light for everything within to live on.
-	Yechidah - the unified soul substance of all things dead within Guf.
-	Neshamah - after death, a Ruach transform into this to enter Guf.
-	Ruach - the souk within humans that lets them have their body of Darkness.
-	Nefesh - contains the Ruach which anchors it to the body of diluted Darkness
-	Chayah - a soul in object, plants, animals etc.
-	Kli - anything that holds light has this property.
-	Tikkun - remains, sparks of shattered souls.
-	Tzimtzum - the filling of light in empty shells and spaces.
-	Sefirot - emanations of God set to lead cohort of Angels, ruler parts of his order, and be staples of the universe.
-	Angels - beings under the Sefirot that reside over domains (functions) of the world.
-	Wise Men - a group surrounding the Throne of God, to help advise and decide on important matters concerning his order.
-	Guf Treasury - previously named the Kugelblitz Reactor, this machine allows the birth and rebirth of souls through consuming then recycling.
+	Ohr Ein Sof: Infinite Light, which existed before the world did and originated from beyond.
+	Ohr: Primordial Light is the light of souls that exists to sustain the world and feed down into Ma'or.
+	Ma'or: a less concentrated Primordial Light for everything within to live on.
+	Yechidah: the unified soul substance of all things dead within Guf.
+	Neshamah: after death, a Ruach transform into this to enter Guf.
+	Ruach: the souk within humans that lets them have their body of Darkness.
+	Nefesh: contains the Ruach which anchors it to the body of diluted Darkness
+	Chayah: a soul in object, plants, animals etc.
+	Kli: anything that holds light has this property.
+	Tikkun: remains, sparks of shattered souls.
+	Tzimtzum: the filling of light in empty shells and spaces.
+	Sefirot: emanations of God set to lead cohort of Angels, ruler parts of his order, and be staples of the universe.
+	Angels: beings under the Sefirot that reside over domains (functions) of the world.
+	Wise Men: a group surrounding the Throne of God, to help advise and decide on important matters concerning his order.
+	Guf Treasury: previously named the Kugelblitz Reactor, this machine allows the birth and rebirth of souls through consuming then recycling.
 
 Through the Breit-Wheeler and Bose-Einstein processes of their ancestors Primordial Light was converted into matter and a liquid. It is similar to Soma as someone starts to feel never-ending happiness, peace, and ignorance.
 
