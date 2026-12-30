@@ -14,9 +14,9 @@
 	Neshamah: 
 		souls after death, a Ruach transform into this to enter Guf.
 	Ruach: 
-		the state a soul is called within living humans. Mind of the soul.
+		the state a soul is called within living humans. Mind & consciousness of the soul.
 	Nefesh: 
-		connected the Ruach which anchors it to the body of diluted Darkness and material world. Physical expressions of the soul.
+		connected the Ruach which anchors it to the body of diluted Darkness and material world. Physical expressions of the soul. This is what non-humans and Angels have.
 	Chayah: 
 		a soul in objectas, plants, animals etc.
 	Masach:
