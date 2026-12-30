@@ -15,6 +15,8 @@
 		contains the Ruach which anchors it to the body of diluted Darkness
 	Chayah: 
 		a soul in objectas, plants, animals etc.
+	Masach:
+	The control for how much light enters a Kli.
 	Kli: 
 		anything that holds light has this property.
 	Tikkun: 
@@ -46,7 +48,7 @@ Primordial Light was consumed to sustain the population as normal food and bever
 
 The key to keeping the Kugelblitz going was the consumption of souls. It was repurposed for the storing souls - through ejection or absorbing. The Ogdoad, masters of the Ark, planned to make the entire dead universe a Paradise. Saclas won over them, and enacted his desire to recreate the world from scratch using Primordial Light.
 
-With the resource being finite despite the mass scale it could be utilised at, God went on to experiment creating unlimited sources. The Primeval Man was the perfect union between the forces of Light and Dark as they infinitely destroyed and recreated the other in balance. The creation had the ability to draw on the origin of Primordial Light, Infinite Light, to source himself. However he was sacrificed in the war against Darkness which was a lost.
+With the resource being finite despite the mass scale it could be utilised at, God went on to experiment creating unlimited sources. The Primeval Man was the perfect union between the forces of Light and Dark as they infinitely destroyed and recreated the other in balance. The creation had the ability to draw on the origin of Primordial Light, Infinite Light, to source himself. However he was sacrificed in the war against Darkness which was a lost. All that remained 
 
 When God went on to stabilise the world he attempted to create two 'seats' in his Tree of Life to continue the flow of Primordial Light by drawing out Infinite Light. The first true light being (Metatron) made in God's image failed. Through tzimtzum, pouring Primordial Light into Darkness to dilute, was the second being (Sandalphon). The modern universe was marked by his birth. Although his pieces had to be scavenged and put back together.
 
