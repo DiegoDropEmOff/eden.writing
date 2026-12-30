@@ -13,6 +13,8 @@
 		cosmic blueprint of man and Angels. True being that was able to simultaneously hold and control Light and Darkness. Was sacrificed in the war against Darkness, with his only remains his zakut and aviut used for future creations.
 	Heavens:
 		A separate realm with various parts to it. God's Kingdom of Light, where the planets & stars, home for most divine creations.
+	Guf Treasury: 
+		previously named the Kugelblitz Reactor, this machine allows the birth and rebirth of souls through consuming then recycling.
 	Metatron:
 		First being made of Ohr in the world. He is a near identical copy to the appearance of God. He is Sefirotic Angel of Keter. He is brother of Sandalphon.
 	Sandalphon:
