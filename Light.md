@@ -29,4 +29,4 @@ Sefirot - emanations of God set to lead cohort of Angels, ruler parts of his ord
 Angels - beings under the Sefirot that reside over domains (functions) of the world
 Wise Men - a group surrounding the Throne of God, to help advise and decide on important matters concerning his order
 
-All things that have light within them hold it in 
+All things that have light within them hold it in a structure called Kli. Kli 
