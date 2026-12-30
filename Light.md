@@ -33,6 +33,8 @@
 		Egoistic desire and the weight of it on one's actions, thought, and life. Made from the Primeval Man's aviut. Affects Magick strength.
 	Zakut:
 		Service to others, yourself, and God. The act of giving. Made from the Primeval Man's zakut. Affects Magick learning.
+	Ohr Yashar:
+		
 	Sefirot: 
 		emanations of God set to lead cohort of Angels, ruler parts of his order, and be staples of the universe.
 	Angels: 
