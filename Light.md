@@ -36,7 +36,7 @@
 	Ohr Yashar:
 		Direct Light that hits aviut.
 	Ohr Chozer:
-		
+		Light that is reflected 
 	Sefirot: 
 		emanations of God set to lead cohort of Angels, ruler parts of his order, and be staples of the universe.
 	Angels: 
