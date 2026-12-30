@@ -32,9 +32,9 @@
 	Angels: 
 		beings under the Sefirot that reside over domains (functions) of the world.
 	Humans:
-		
+		Klipot with siuld
 	Klipot:
-		Empty husks, shells of Darkness.
+		empty husks, shells of Darkness.
 	Wise Men: 
 		a group surrounding the Throne of God, to help advise and decide on important matters concerning his order.
 	Guf Treasury: 
