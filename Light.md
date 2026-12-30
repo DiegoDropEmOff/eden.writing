@@ -11,8 +11,6 @@
 		the flow of Light into entities. Like devices accepting a connection.
 	Yechidah: 
 		the unified soul substance of all things dead within Guf.
-	Neshamah: 
-		souls after death, a Ruach transform into this to enter Guf.
 	Ruach: 
 		the state a soul is called within living humans. Mind & consciousness of the soul.
 	Nefesh: 
