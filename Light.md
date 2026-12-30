@@ -30,6 +30,6 @@ Angels - beings under the Sefirot that reside over domains (functions) of the wo
 Wise Men - a group surrounding the Throne of God, to help advise and decide on important matters concerning his order
 Guf Treasury - previously named the Kugelblitz Reactor, this machine allows the birth and rebirth of souls through consuming then recycling
 
-All things that have light within them hold it in a structure called Kli. Everyone has a different sized chamber. They amount of Light that can be held can be increased. Pure lustful desire can reduced it. Taking in higher energy not suited for your vessel can shatter it. It can be affected by tzimtzum. After First Epoch humans had their Kli generally restricted except for a few - who became part of the Church.
+All things that have light within them hold it in a structure called Kli. Everyone has a different sized chamber. They amount of Light that can be held can be increased. Pure lustful desire can reduced it. Taking in higher energy not suited for your vessel can shatter it. It can be affected by tzimtzum. After First Epoch humans had their Kli generally restricted except for a few - who became part of the Church as practitioners of Magick to fight 
 
 It's affected by aviut (weight of desire, egoistic desire). All have that. The Angels are different as they're filled with more zakut (service to others and God) than humans.
