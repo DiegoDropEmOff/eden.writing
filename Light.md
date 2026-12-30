@@ -11,6 +11,8 @@
 		Creator of the world. King of Kings, Light of Lights. Ruler of everything. He is responsible for the systems that hold the current order together. He no longer exists as himself, the role is served by his proxy, Metatron in rotation with Sandalphon.
 	The Primeval Man:
 		cosmic blueprint of man and Angels. True being that was able to simultaneously hold and control Light and Darkness. Was sacrificed in the war against Darkness, with his only remains his zakut and aviut used for future creations.
+	Heavens:
+		A separate realm with various parts to it. God's Kingdom of Light, where the planets & stars, home for most divine creations.
 	Metatron:
 		First being made of Ohr in the world. He is a near identical copy to the appearance of God. He is Sefirotic Angel of Keter. He is brother of Sandalphon.
 	Sandalphon:
