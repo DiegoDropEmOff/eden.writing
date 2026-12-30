@@ -30,7 +30,7 @@
 	Aviut:
 		Egoistic desire and the weight of it on one's actions, thought, and life.
 	Zakut:
-		
+		Service to others, yourself, and God. The act of giving.
 	Sefirot: 
 		emanations of God set to lead cohort of Angels, ruler parts of his order, and be staples of the universe.
 	Angels: 
