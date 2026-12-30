@@ -5,6 +5,8 @@
 		Primordial Light is the light of souls that exists to sustain the world and feed down into Ma'or.
 	Ma'or: 
 		a less concentrated Primordial Light for everything within to live on.
+	Hashpa'a
+		
 	Yechidah: 
 		the unified soul substance of all things dead within Guf.
 	Neshamah: 
