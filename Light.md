@@ -76,4 +76,4 @@ In the end, God would find a way to draw on Infinite Light to fuel his systems. 
 
 All things that have light within them hold it in a structure called Kli. Everyone has a different sized chamber. They amount of Light that can be held can be increased. Pure lustful desire can reduced it. Taking in higher energy not suited for your vessel can shatter it. It can be affected by tzimtzum. After First Epoch humans had their Kli generally restricted except for a few - who became part of the Church as practitioners of Magick to cleanse Darkness.
 
-It's affected by aviut (weight of desire, egoistic desire). All have that. The Angels are different as they're filled with more zakut than humans.
+It's affected by aviut. All have that. The Angels are different as they're filled with more zakut than humans.
