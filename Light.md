@@ -19,6 +19,8 @@
 		connected the Ruach which anchors it to the body of diluted Darkness and material world. Physical expressions of the soul. Animals and plants exclusively have this type of soul only.
 	Chayah: 
 		 tikkun of the Primeval Man's Light that flows in some humans, energising the ability to do Magick.
+	Chiyah:
+	
 	Masach:
 		the gateway control for how much light enters a Kli.
 	Kli: 
