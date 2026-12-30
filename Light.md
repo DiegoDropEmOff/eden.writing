@@ -4,7 +4,7 @@ Through the Breit-Wheeler and Bose-Einstein processes of their ancestors Primord
 
 Primordial Light was consumed to sustain the population as normal food and beverage ran out. Since the body is a physically projected image of the soul, individuals ended up dissolving and being taken in by the Kugelblitz Reactor as it was the closest conglomeration of souls.
 
-The key to keeping the Kugelblitz going was the consumption of souls. It was repourposed of storing souls - through ejection or absorbing. The Ogdoad, masters of the Ark, planned to make the entire dead universe a Paradise. Saclas (God before he was God) won over them with his wish to recreate the world from scratch using Primordial Light.
+The key to keeping the Kugelblitz going was the consumption of souls. It was repurposed for the storing souls - through ejection or absorbing. The Ogdoad, masters of the Ark, planned to make the entire dead universe a Paradise. Saclas (God before he was God) won over them with his wish to recreate the world from scratch using Primordial Light.
 
 With the resource being finite despite the mass scale it could be utilised at, God went on to experiment creating unlimited sources. The Primeval Man was the perfect union between the forces of Light and Dark as they infinitely destroyed and recreated the other in balance. He also discovered the origin of Light - the Ohr Ein Sof (Infinite Light) which the man could draw out to source his Primordial Light. However he was sacrificed in the war against Darkness which was a lost.
 
