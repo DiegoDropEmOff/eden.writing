@@ -46,7 +46,7 @@
 	God:
 		Creator of the world. King of Kings, Light of Lights. Ruler of everything. He is responsible for the systems that hold the current order together. He no longer exists as himself, the role is served by his proxy, Metatron in rotation with Sandalphon.
 	The Primeval Man:
-		
+		blueprint of 
 	Metatron:
 		First being made of Ohr in the world. He is a near identical copy to the appearance of God. He is Sefirotic Angel of Keter. He is brother of Sandalphon.
 	Sandalphon:
