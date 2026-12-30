@@ -16,9 +16,9 @@
 	Guf Treasury: 
 		previously named the Kugelblitz Reactor, this machine allows the birth and rebirth of souls through consuming then recycling.
 	Metatron:
-		first being made of Ohr in the world. He is a near identical copy to the appearance of God. He is the Sefirotic Angel of Keter. He is brother of Sandalphon.
+		first being made of Ohr in the world. He is a near identical copy to the appearance of God. He is the Sefirotic Angel of Keter, and brother of Sandalphon.
 	Sandalphon:
-		fecond being made of Ohr in the world. He was made a near identical copy to the appearance of God until the tzimtzum imploded him. Although he was put back together his face would never keep the same appearance. He is the Sefirotic Angel of Malkuth. He is brother of Metatron.
+		fecond being made of Ohr in the world. He was made a near identical copy to the appearance of God until the tzimtzum imploded him. Although he was put back together his face would never keep the same appearance. He is the Sefirotic Angel of Malkuth, and brother of Metatron.
 	Tree of Life
 		the internal wiring and components which Light uses to form and sustain the world. Made of ten attributes called Sefirot which are 'faces' of God, with many responsibiltiies under their own rule and patronage.
 	Sefirot: 
