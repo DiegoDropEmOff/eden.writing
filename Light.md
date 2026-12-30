@@ -28,7 +28,7 @@
 	Wise Men: 
 		a group surrounding the Throne of God, to help advise and decide on important matters concerning his order.
 	Hashpa'a
-		the emission of Light from the Tree of Life down to entities that needs it. Similar to antennas sending signals.
+		the emission of Light from the Tree of Life down to entities that need it. Similar to antennas sending signals.
 	Shefa
 		the flow of Light into entities. Like devices accepting a connection.
 	Yechidah: 
@@ -36,7 +36,7 @@
 	Chayah: 
 		 tikkun of the Primeval Man's Light that flows in some humans, energising the ability to do Magick.
 	Neshamah: 
-		souls after death, a Ruach transform into this to enter Guf.
+		souls after death, a Ruach transforms into this to enter Guf.
 	Ruach: 
 		what the state of a soul is called within living humans. Mind & consciousness of the soul.
 	Nefesh: 
