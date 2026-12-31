@@ -16,7 +16,7 @@ This part of history is quite hazy. By the end of it the Ogdoad were dead, Nothi
 
 Below is myth.
 
-In the Darkness of the universe, a bright star was born. It was Light. This Steward saw the World of Darkness, and was saddened at the state. He began to purify everything in the filth of black. Noticing this, the Mother in Black tried to Several wars fought against the Prince of Darkness, Asherah. Saclas and his 10 children were successful. Victory was gained by pouring their power into a weapon - Adam Qadmon. Swallowed unsuspectingly by Namrūs which destroyed them.
+In the Darkness of the universe, a bright star was born. It was Light. This Steward saw the World of Darkness, and was saddened at the state. He began to purify everything in the filth of black. Noticing this, the Mother in Black tried to crush th specks but failed. Several wars fought against the Prince of Darkness, Asherah. Saclas and his 10 children were successful. Victory was gained by pouring their power into a weapon - Adam Qadmon. Swallowed unsuspectingly by Namrūs which destroyed them.
 - Athoth
 - Elaios
 - Astaphaios 
