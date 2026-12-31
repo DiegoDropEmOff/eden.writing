@@ -2,7 +2,7 @@ Before the new world was born in space roamed the Qadmon Ark. The ship was creat
 
 In the midst of this was Saclas. He was a junior scientist in a new research area in Light energies. The previous government disregarded it as a waste of time and resources. However the Ogdoad was much more invested. The technologies developed, a Kugelblitz Reactor for example, were highly fragile and deemed too much of a safety risk to the inhabitants of the ship for research to even progress. Nevertheless the Ogdoad expelled or disappeared most the workers. Saclas was one of the lucky ones, Young, easier to control, and ambitious.
 
-The Ark held the last pure photons. The group developed these into Primordial Light by extracting a little bit of Inflaton into a device called WINGS - Saclas was the one who used the first prototype to collect Inflaton. It's is the left over ionised photons from the death of energy.
+Drawing on the theory of their ancestors, the new research team were instructed to figure out 
 
 Saclas was jealous that he wasn't chosen to be part of the Ogdoad.
 
