@@ -5,6 +5,7 @@
 		primordial Light is the light of souls that exists to sustain the world and feed down into Ma'or.
 	Ma'or: 
 		a less concentrated Primordial Light for everything within to live on.
+	Chos
 	Saclas:
 		A passenger on the Qadmon Ark. He worked for the Ogdoad as their foremost assistant in the collection of Primordial Light. This was God before he was God.
 	God:
@@ -70,7 +71,7 @@
 
 Through the Breit-Wheeler and Bose-Einstein processes of their ancestors Primordial Light was converted into matter and a liquid. It is similar to Soma as someone starts to feel never-ending happiness, peace, and ignorance.
 
-Primordial Light was consumed to sustain the population as food stock ran low. Since the body is a physically projected image of the soul, individuals ended up dissolving and being taken in by the Kugelblitz Reactor as it was the closest conglomeration of souls.
+Primordial Light was consumed to sustain the population as food stocks ran low. Since the body is a physically projected image of the soul, individuals ended up dissolving and being taken in by the Kugelblitz Reactor as it was the closest conglomeration of souls.
 
 The key to keeping the Kugelblitz going was the consumption of souls. It was repurposed for the storing souls - through ejection or absorbing. The Ogdoad, masters of the Ark, planned to make the entire dead universe a Paradise. Saclas won over them, and enacted his desire to recreate the world from scratch using Ohr.
 
