@@ -12,9 +12,7 @@ It was at this point all other scientists except Saclas left. They couldn't cont
 
 The Ogdoad did their own research. They were experts after all. The secret to P-Light was found. What was it? Unknown. Their goal became aligned with the vision. Saclas saw otherwise. He wanted them to use light for the purpose of rebirthing the universe. Souls were the collective memories and essence of the deceased. A sort of a life. Could this 'life' not be used as seeds to tender and grow newer life. Could they (Ogdoad) transcend death using P-Light as consciousnesses within P-Light to watcher over this? They ignored him. The death of creation was a fear that could never be stopped - there was no way to believe anything could persist beyond the reason of Darkness.
 
-Once released he decided to concoct a rebellion, spinning what the Ogdoad was doing as corrupt. When the chaos started, the Eight tried to use their catalyst to initiate their plan to dissolve everything into their God vessel. It shutdown due to a failsafe Saclas left. In mania then killed them with: his barehands, objects, anything in the command centre. He then merged himself with the vessel, becoming the God of Light. 
 
-The God would find the second Ark which he decided to fashion into a celestial sphere called Heaven, a seat for this Throne. The first Ark would be transformed into Adam Qadmon, his most prized possession. Together, they would fight against the Darkness and conduct experiments with Inflaton, now called Primordial Light.
 
 That's exactly what happened, below is the myth.
 
