@@ -70,7 +70,7 @@
 
 Through the Breit-Wheeler and Bose-Einstein processes of their ancestors Primordial Light was converted into matter and a liquid. It is similar to Soma as someone starts to feel never-ending happiness, peace, and ignorance.
 
-Primordial Light was consumed to sustain the population as normal food and beverage ran out. Since the body is a physically projected image of the soul, individuals ended up dissolving and being taken in by the Kugelblitz Reactor as it was the closest conglomeration of souls.
+Primordial Light was consumed to sustain the population as food stock ran low. Since the body is a physically projected image of the soul, individuals ended up dissolving and being taken in by the Kugelblitz Reactor as it was the closest conglomeration of souls.
 
 The key to keeping the Kugelblitz going was the consumption of souls. It was repurposed for the storing souls - through ejection or absorbing. The Ogdoad, masters of the Ark, planned to make the entire dead universe a Paradise. Saclas won over them, and enacted his desire to recreate the world from scratch using Ohr.
 
