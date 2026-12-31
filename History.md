@@ -18,9 +18,7 @@ Below is myth.
 
 In the Darkness of the universe, a bright star was born. It was Light. This Steward saw the World of Darkness, and was saddened at the state. He began to purify everything in the filth of black. Noticing this, the Mother in Black tried to crush the specks but failed. A war then erupted between the children of the Light and Dark. Light won the war by making a special being merged between both worlds and having the Mother devour it. She wad destroyed with all but one aspect of her surviving. Regardless it posed no threat to Light's new order.
 
-In the aftermath, Saclas consumed his sons and daughters through sacrifice to strengthen himself. This inexplicably weakened him (he took in Darkness without realising) and the Primordial Light tied to him. To prevent the Primal Light from dying light he shed his shell into a material, physical vessel. His creations would be made the same way. Called the Sefirot. Vessels to continue the flow (shefa) of what was left from the Primal Light.
-
-God imbued what was left of Primal Light into the Tree of Death which reappropriate the vessels of the world from the Darkness. These vessels have been shared or even reintegrated between Sefirot of the Tree of Life. To anchored them to the physical plane, ten of the greatest stars. Keter has control over all - as they descend from it.
+The war all but tainted most of the Light. This is why God imbued what was left of Prime Light into the Tree of Death which reappropriate the vessels of the world from the Darkness. These vessels have been shared or even reintegrated between Sefirot of the Tree of Life. To anchored them to the physical plane, ten of the greatest stars. Keter has control over all - as they descend from it.
 - Existence (Tiferet + Yesod + Malkuth)
 - Death (Gevurah + Hod + Netzach)
 - Time (Chokmah + Yesod)
