@@ -8,7 +8,7 @@ To even go out a device called WINGS had to be made. P-Light samples were collec
 
 Then patients started 'disappearing'. Only their clothes were left behind. When placed under observation, they were melting into bright lights. Where did they go? The Kugelblitz Reactor. It was the strongest attractor and concentration of other, as scientists began to go with, souls. Presented to the Ogdoad this opened up all sorts of opportunities. However there was a problem - the reactor starting changing. It only ever needed P-Light extracted from the void to run. But the human light experimented made it 'addicted' to souls, which made it rely on them to run. It was unknown why at this time. The Ogdoad didn't care; they sanctioned more subjects to be fed into the reactor. It would be okay as there were concerns of food running low in the ship.
 
-It was at this point all other scientists except Saclas left. They couldn't continue with unethical experiments anymore. This was unfortunate as Saclas poisoned them with P-Light to silence any potential leaks. 
+It was at this point all other scientists except Saclas left. They couldn't continue with unethical experiments anymore. This was unfortunate as Saclas poisoned them with P-Light to silence any potential leaks. That's when him and the Ogdoad became to look beyond the reactor. What other potential did it and the Light hold. 
 
 Saclas was jealous that he wasn't chosen to be part of the Ogdoad.
 
