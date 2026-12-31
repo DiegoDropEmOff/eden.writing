@@ -10,7 +10,7 @@ Then patients started 'disappearing'. Only their clothes were left behind. When 
 
 It was at this point all other scientists except Saclas left. They couldn't continue with unethical experiments anymore. This was unfortunate as Saclas poisoned them with P-Light to silence any potential leaks. That's when him and the Ogdoad became to look beyond the reactor. What other potential did it and the Light hold. The 8 decided and though that if they could connect the reactor to the light outside, couldn't the universe become a paradise full of souls? Why did they come to this conclusion?
 
-The Ogdoad did their own research. They were experts after all. The secret to P-Light was found. What was it? Unknown. Their goal became aligned with the vision. Saclas saw otherwise. He wanted them to use light for the purpose of rebirthing the universe. Souls were the collective memories and essence of the deceased. A sort of a life. Could this 'life' not be used as seeds to tender and grow newer life. Could they (Ogdoad) 
+The Ogdoad did their own research. They were experts after all. The secret to P-Light was found. What was it? Unknown. Their goal became aligned with the vision. Saclas saw otherwise. He wanted them to use light for the purpose of rebirthing the universe. Souls were the collective memories and essence of the deceased. A sort of a life. Could this 'life' not be used as seeds to tender and grow newer life. Could they (Ogdoad) transcend death using P-Light as consciousnesses within P-Light to watcher over this?
 
 Saclas was jealous that he wasn't chosen to be part of the Ogdoad.
 
