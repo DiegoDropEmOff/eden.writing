@@ -29,7 +29,9 @@ The war all but tainted most of the Light. This is why God imbued what was left 
 - Soulhood (Binah + Yesod)
 - Nature (Tiferet + Yesod + Malkuth)
 
-The First Epoch is when the Sefirot walked among humans. Their roles were to act as guardians for humanity. God decided to leave everything to their care as he went to look for something (Adam) between the Light and Darkness of the universe. Humans were ignorant and only knew desire. There were 12 Tribes. Among the most prominent leaders were the sisters Eve with her adopted siblings—Lilith and Rahab. Everyone was at peace despite being divided. Eternal bliss. One day Eve decided to look for fruit before falling into a cave with a dead tree. There was a large serpent which contained the stars. It spoke to her of things she could not understand. She ran.
+CHECK BELOW
+
+The First Epoch is when the Sefirot walked among humans. Their roles were to act as guardians for humanity. God decided to leave everything to their care as he went to look for something (Adam) between the Light and Darkness of the universe. Humans were ignorant and only knew desire. There were 12 Tribes. Among the most prominent leaders were the sisters Eve with her adopted siblings Lilith and Rahab. Everyone was at peace despite being divided. Eternal bliss. One day Eve decided to look for fruit before falling into a cave with a dead tree. There was a large serpent which contained the stars. It spoke to her of things she could not understand. She ran.
 
 When asked what was wrong by one of the Sefirot she declined to answer. Brushing off the concern.
 
