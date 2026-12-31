@@ -14,7 +14,7 @@ The Ogdoad did their own research. They were experts after all. The secret to P-
 
 This part of history is quite hazy. By the end of it the Ogdoad were dead, Nothing stood between Saclas and his plan. It wasn't that long after he shed his original form, becoming the Helmsman of Light, or just God.
 
-That's exactly what happened, below is the myth.
+Below is myth.
 
 Though untrue, some of the myth is parabolic in references. While the universe dies and gets reborn. While the composition changes, things can remain the same in a cyclic sense. The old one died, in its place a void of Darkness became the world. In the void there existed the Kingdom of Light. There the survivors of the previous Epoch survived by transmuting their existence into light rays.
 
