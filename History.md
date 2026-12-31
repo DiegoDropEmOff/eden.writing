@@ -2,7 +2,7 @@ Before the new world was born in space roamed the Qadmon Ark. The ship was creat
 
 In the midst of this was Saclas. He was a junior scientist in a new research area in Light energies. The previous government disregarded it as a waste of time and resources. However the Ogdoad was much more invested. The technologies developed, a Kugelblitz Reactor for example, were highly fragile and deemed too much of a safety risk to the inhabitants of the ship for research to even progress. Nevertheless the Ogdoad expelled or disappeared most the workers. Saclas was one of the lucky ones, Young, easier to control, and ambitious.
 
-Drawing on the theory of their ancestors, the new research team were instructed to figure out how to extract
+Drawing on the theory of their ancestors, the new research team were instructed to figure out how to extract Light
 
 Saclas was jealous that he wasn't chosen to be part of the Ogdoad.
 
