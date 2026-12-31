@@ -18,7 +18,7 @@ Below is myth.
 
 In the Darkness of the universe, a bright star was born. It was Light. This Steward saw the World of Darkness, and was saddened at the state. He began to purify everything in the filth of black. Noticing this, the Mother in Black tried to crush the specks but failed. A war then erupted between the children of the Light and Dark. Light won the war by making a special being merged between both worlds and having the Mother devour it. She wad destroyed with all but one aspect of her surviving. Regardless it posed no threat to Light's new order.
 
-The war all but tainted most of the Light. This is why God imbued what was left of Prime Light into a Tree of Life to keep the new world running and viable. Each held an authority 
+The war all but tainted most of the Light. This is why God imbued what was left of Prime Light into a Tree of Life to keep the new world running and viable. Each 
 - Existence (Tiferet + Yesod + Malkuth)
 - Death (Gevurah + Hod + Netzach)
 - Time (Chokmah + Yesod)
