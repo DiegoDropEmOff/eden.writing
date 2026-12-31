@@ -1,6 +1,6 @@
 Before the new world was born in space roamed the Qadmon Ark. The ship was created on Earth right before the collapse of the universe. Chosen survivors and a collection of plants, animals, and countless artefacts of humanity were stored in. At first a government led the populace until a coup overthrew them. A secret group of 8 persons called the Ogdoad would lead the organisation of the ship from the shadows. These would be the most talented & skilled people in their respective fields. Justice, welfare, education, science, combat, administration, business, and leadership. Countless leaders would be their face, then regularly replaced if they went against the will of the society.
 
-In the midst of this, 
+In the midst of this was Saclas. He was a junior scientist in 
 
 The Ark held the last pure photons. The group developed these into Primordial Light by extracting a little bit of Inflaton into a device called WINGS - Saclas was the one who used the first prototype to collect Inflaton. It's is the left over ionised photons from the death of energy.
 
