@@ -16,7 +16,7 @@ This part of history is quite hazy. By the end of it the Ogdoad were dead, Nothi
 
 Below is myth.
 
-In the Darkness of the universe, a bright star was born. It was Light. This Steward saw the World of Darkness, and was saddened at the state. He began to purify everything in the filth of black. Noticing this, the Mother in Black tried to crush the specks but failed. A war then erupted between the children of the Light and Dark. Light won the war by making a special being merged between both worlds and having the Mother devour it. She wad destroyed with all but one aspect of her surviving. Regardl
+In the Darkness of the universe, a bright star was born. It was Light. This Steward saw the World of Darkness, and was saddened at the state. He began to purify everything in the filth of black. Noticing this, the Mother in Black tried to crush the specks but failed. A war then erupted between the children of the Light and Dark. Light won the war by making a special being merged between both worlds and having the Mother devour it. She wad destroyed with all but one aspect of her surviving. Regardless it posed no threat to Light's new order.
 
 In the aftermath, Saclas consumed his sons and daughters through sacrifice to strengthen himself. This inexplicably weakened him (he took in Darkness without realising) and the Primordial Light tied to him. To prevent the Primal Light from dying light he shed his shell into a material, physical vessel. His creations would be made the same way. Called the Sefirot. Vessels to continue the flow (shefa) of what was left from the Primal Light.
 
