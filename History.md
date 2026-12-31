@@ -4,7 +4,7 @@ In the midst of this was Saclas. He was a junior scientist in a new research are
 
 Drawing on the theory of their ancestors, the new research team were instructed to figure out how to extract Light from the outside space. The universe was a void of nothingness. This was called Primordial Darkness. Chaos matter. Within that were tendrils and sparks of what was called Primordial Light. It was assumed that both were the opposites. They were theorised to be the first two substances before  the true existence of everything in the universe, before the Big Bang. Hence the Primordial, or Prime.
 
-To even go out a device called WINGS had to be made. P-Light samples were collected. Nothing was capable of analysing them in their current state, that is when Saclas tested inputing it into the Kugelblitz Reactor, converting light to matter and liquid form. No conclusive data could be drawn about it, other than the edibility of the materials. That's why tests were conducted on people. That was Saclas' idea. Soon after consuming P-Light people would experience adverse effects: delusions, 
+To even go out a device called WINGS had to be made. P-Light samples were collected. Nothing was capable of analysing them in their current state, that is when Saclas tested inputing it into the Kugelblitz Reactor, converting light to matter and liquid form. No conclusive data could be drawn about it, other than the edibility of the materials. That's why tests were conducted on people. That was Saclas' idea. Soon after consuming P-Light people would experience adverse effects: delusions, outburst of joy, 
 
 Saclas was jealous that he wasn't chosen to be part of the Ogdoad.
 
