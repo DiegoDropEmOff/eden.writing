@@ -6,7 +6,7 @@
 	Ma'or: 
 		a less concentrated Primordial Light for everything within to live on.
 	Choshek:
-		a type of Darkness that corrupts and traps light. It is intense desire, destruction of the self, and the root of all evil in the world.
+		Darkness that corrupts and traps light. It is intense desire, destruction of the self, and the root of all evil in the world.
 	Saclas:
 		a scientist on the Qadmon Ark. He worked for the Ogdoad as their foremost assistant in the collection of Primordial Light. This was God before he was God.
 	God:
