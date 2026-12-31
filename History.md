@@ -6,7 +6,7 @@ Drawing on the theory of their ancestors, the new research team were instructed 
 
 To even go out a device called WINGS had to be made. P-Light samples were collected. Nothing was capable of analysing them in their current state, that is when Saclas tested inputing it into the Kugelblitz Reactor, converting light to matter and liquid form. No conclusive data could be drawn about it, other than the edibility of the materials. That's why tests were conducted on people. That was Saclas' idea. Soon after consuming P-Light people would experience adverse effects: delusions, outbursts of joy, strange serenity, quietness, whispering erratically, laughter on strange occasions, extreme weight loss in short periods of time. 
 
-Then patients started 'disappearing'. Only their clothes were left behind. 
+Then patients started 'disappearing'. Only their clothes were left behind. Then
 
 Saclas was jealous that he wasn't chosen to be part of the Ogdoad.
 
