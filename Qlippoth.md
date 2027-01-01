@@ -1,4 +1,4 @@
-Qlippoth is mirror version of Tree of Life, bathed in the shadow of Darkness. It totals seven members for each , each opposing a divinity on the Tree of Life. Satan is their sovereign, with whom they reign alongside in the Seas of Chaos (Darkness not touched by the Light).
+Qlippoth is mirror version of Tree of Life, bathed in the shadow of Darkness. It totals seven members who each oppose a Sefirot. Satan is their sovereign, with whom they reign alongside in the Seas of Chaos (Darkness not touched by the Light).
 
 Satan created them by imprinting the respective Sefirot, which then had darkness injected into the vessels. All are unknowingly subject to his control except Lilith.
 
